@@ -1,11 +1,11 @@
 {
  "schema": 1,
  "about": "Public GitHub activity of github.com/roydonsequeira, written daily for Vaani on roydonsequeira.com. Dates are in India time (UTC+05:30).",
- "as_of": "2026-11-28",
- "generated_at": "2026-11-28T01:27Z",
+ "as_of": "2026-11-29",
+ "generated_at": "2026-11-28T23:41Z",
  "upstream": {
-  "merged": 51,
-  "open": 21,
+  "merged": 52,
+  "open": 20,
   "projects": 10,
   "since": "2026-10-03",
   "by_project": [
@@ -26,6 +26,10 @@
     "merged": 2
    },
    {
+    "repo": "microsoft/PyRIT",
+    "merged": 2
+   },
+   {
     "repo": "unslothai/unsloth",
     "merged": 2
    },
@@ -35,10 +39,6 @@
    },
    {
     "repo": "langfuse/langfuse",
-    "merged": 1
-   },
-   {
-    "repo": "microsoft/PyRIT",
     "merged": 1
    },
    {
@@ -52,6 +52,18 @@
   ]
  },
  "days": [
+  {
+   "date": "2026-11-29",
+   "merged": [
+    {
+     "repo": "microsoft/PyRIT",
+     "title": "FIX: Map dotted and over-long MCP tool names to valid tool names",
+     "url": "https://github.com/microsoft/PyRIT/pull/4489"
+    }
+   ],
+   "opened": [],
+   "pushed": []
+  },
   {
    "date": "2026-11-27",
    "merged": [
@@ -71,6 +83,17 @@
    "pushed": []
   },
   {
+   "date": "2026-11-26",
+   "merged": [],
+   "opened": [],
+   "pushed": [
+    {
+     "repo": "CORTEX-Private-Intelligence-Framework",
+     "pushes": 2
+    }
+   ]
+  },
+  {
    "date": "2026-11-25",
    "merged": [],
    "opened": [
@@ -78,24 +101,6 @@
      "repo": "career-ops-hq/career-ops",
      "title": "fix(application-answers): stop --read-draft at the archived posting",
      "url": "https://github.com/career-ops-hq/career-ops/pull/7805"
-    }
-   ],
-   "pushed": []
-  },
-  {
-   "date": "2026-11-22",
-   "merged": [
-    {
-     "repo": "career-ops-hq/career-ops",
-     "title": "fix(audit-portals): check the --baseline file before fetching any board",
-     "url": "https://github.com/career-ops-hq/career-ops/pull/7576"
-    }
-   ],
-   "opened": [
-    {
-     "repo": "career-ops-hq/career-ops",
-     "title": "fix(audit-portals): check the --baseline file before fetching any board",
-     "url": "https://github.com/career-ops-hq/career-ops/pull/7576"
     }
    ],
    "pushed": []
@@ -107,12 +112,6 @@
    "title": "docs(workday): update the Cloudflare 429 note after the ALPN fix",
    "url": "https://github.com/career-ops-hq/career-ops/pull/7906",
    "opened": "2026-11-27"
-  },
-  {
-   "repo": "microsoft/PyRIT",
-   "title": "FIX: Map dotted and over-long MCP tool names to valid tool names",
-   "url": "https://github.com/microsoft/PyRIT/pull/4489",
-   "opened": "2026-11-21"
   },
   {
    "repo": "OpenBMB/UltraRAG",
@@ -149,6 +148,12 @@
    "title": "fix(reference): keep raw QK output for Attention mode 0 with softcap",
    "url": "https://github.com/onnx/onnx/pull/8715",
    "opened": "2026-10-31"
+  },
+  {
+   "repo": "agno-agi/agno",
+   "title": "fix: stop the background concurrency cache from keeping closed event loops alive",
+   "url": "https://github.com/agno-agi/agno/pull/11324",
+   "opened": "2026-10-27"
   }
  ],
  "repositories": [
@@ -157,8 +162,8 @@
    "url": "https://github.com/roydonsequeira/CORTEX-Private-Intelligence-Framework",
    "description": "Private, local-first AI agent: planning, sandboxed tools, four-tier memory, streaming UI and OpenTelemetry. Runs entirely on your machine with Ollama.",
    "language": "Python",
-   "stars": 7,
-   "pushed": "2026-11-26"
+   "stars": 9,
+   "pushed": "2026-11-28"
   },
   {
    "name": "Skin-Lesion-Segmentation-in-TensorFlow-2.0",
