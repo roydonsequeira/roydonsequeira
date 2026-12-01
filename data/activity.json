@@ -1,8 +1,8 @@
 {
  "schema": 1,
  "about": "Public GitHub activity of github.com/roydonsequeira, written daily for Vaani on roydonsequeira.com. Dates are in India time (UTC+05:30).",
- "as_of": "2026-11-30",
- "generated_at": "2026-11-30T00:15Z",
+ "as_of": "2026-12-01",
+ "generated_at": "2026-12-01T08:32Z",
  "upstream": {
   "merged": 54,
   "open": 18,
@@ -173,7 +173,7 @@
    "description": "Private, local-first AI agent: planning, sandboxed tools, four-tier memory, streaming UI and OpenTelemetry. Runs entirely on your machine with Ollama.",
    "language": "Python",
    "stars": 9,
-   "pushed": "2026-11-29"
+   "pushed": "2026-12-01"
   },
   {
    "name": "Skin-Lesion-Segmentation-in-TensorFlow-2.0",
