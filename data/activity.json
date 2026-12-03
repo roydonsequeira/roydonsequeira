@@ -1,17 +1,17 @@
 {
  "schema": 1,
  "about": "Public GitHub activity of github.com/roydonsequeira, written daily for Vaani on roydonsequeira.com. Dates are in India time (UTC+05:30).",
- "as_of": "2026-12-01",
- "generated_at": "2026-12-01T08:32Z",
+ "as_of": "2026-12-04",
+ "generated_at": "2026-12-03T19:30Z",
  "upstream": {
-  "merged": 54,
-  "open": 18,
+  "merged": 56,
+  "open": 20,
   "projects": 10,
   "since": "2026-10-03",
   "by_project": [
    {
     "repo": "career-ops-hq/career-ops",
-    "merged": 32
+    "merged": 34
    },
    {
     "repo": "langchain-ai/deepagents",
@@ -53,6 +53,57 @@
  },
  "days": [
   {
+   "date": "2026-12-03",
+   "merged": [],
+   "opened": [
+    {
+     "repo": "career-ops-hq/career-ops",
+     "title": "fix(skill-extract): recognize Jira, Git, Linux, Oracle and Excel",
+     "url": "https://github.com/career-ops-hq/career-ops/pull/8318"
+    }
+   ],
+   "pushed": []
+  },
+  {
+   "date": "2026-12-02",
+   "merged": [
+    {
+     "repo": "career-ops-hq/career-ops",
+     "title": "fix(ci): have the rewrite-blocker upgrade leg change hm-audit.md itself",
+     "url": "https://github.com/career-ops-hq/career-ops/pull/8220"
+    },
+    {
+     "repo": "career-ops-hq/career-ops",
+     "title": "fix(jd-skill-gap): don't read a bullet's sentence opener as a skill",
+     "url": "https://github.com/career-ops-hq/career-ops/pull/8218"
+    }
+   ],
+   "opened": [
+    {
+     "repo": "career-ops-hq/career-ops",
+     "title": "fix(ci): have the rewrite-blocker upgrade leg change hm-audit.md itself",
+     "url": "https://github.com/career-ops-hq/career-ops/pull/8220"
+    },
+    {
+     "repo": "career-ops-hq/career-ops",
+     "title": "fix(jd-skill-gap): don't read a bullet's sentence opener as a skill",
+     "url": "https://github.com/career-ops-hq/career-ops/pull/8218"
+    }
+   ],
+   "pushed": []
+  },
+  {
+   "date": "2026-12-01",
+   "merged": [],
+   "opened": [],
+   "pushed": [
+    {
+     "repo": "CORTEX-Private-Intelligence-Framework",
+     "pushes": 1
+    }
+   ]
+  },
+  {
    "date": "2026-11-29",
    "merged": [
     {
@@ -73,50 +124,15 @@
    ],
    "opened": [],
    "pushed": []
-  },
-  {
-   "date": "2026-11-27",
-   "merged": [
-    {
-     "repo": "career-ops-hq/career-ops",
-     "title": "fix(application-answers): stop --read-draft at the archived posting",
-     "url": "https://github.com/career-ops-hq/career-ops/pull/7805"
-    }
-   ],
-   "opened": [
-    {
-     "repo": "career-ops-hq/career-ops",
-     "title": "docs(workday): update the Cloudflare 429 note after the ALPN fix",
-     "url": "https://github.com/career-ops-hq/career-ops/pull/7906"
-    }
-   ],
-   "pushed": []
-  },
-  {
-   "date": "2026-11-26",
-   "merged": [],
-   "opened": [],
-   "pushed": [
-    {
-     "repo": "CORTEX-Private-Intelligence-Framework",
-     "pushes": 2
-    }
-   ]
-  },
-  {
-   "date": "2026-11-25",
-   "merged": [],
-   "opened": [
-    {
-     "repo": "career-ops-hq/career-ops",
-     "title": "fix(application-answers): stop --read-draft at the archived posting",
-     "url": "https://github.com/career-ops-hq/career-ops/pull/7805"
-    }
-   ],
-   "pushed": []
   }
  ],
  "open_pull_requests": [
+  {
+   "repo": "career-ops-hq/career-ops",
+   "title": "fix(skill-extract): recognize Jira, Git, Linux, Oracle and Excel",
+   "url": "https://github.com/career-ops-hq/career-ops/pull/8318",
+   "opened": "2026-12-03"
+  },
   {
    "repo": "OpenBMB/UltraRAG",
    "title": "fix(prompt): stop HTML-escaping prompt values",
@@ -143,6 +159,12 @@
   },
   {
    "repo": "pytorch/pytorch",
+   "title": "Use torch.finfo(dtype).eps as F.normalize's default eps",
+   "url": "https://github.com/pytorch/pytorch/pull/204410",
+   "opened": "2026-11-11"
+  },
+  {
+   "repo": "pytorch/pytorch",
    "title": "[checkpoint] Add register_determinism_check for custom determinism checks",
    "url": "https://github.com/pytorch/pytorch/pull/203194",
    "opened": "2026-11-03"
@@ -152,18 +174,6 @@
    "title": "fix(reference): keep raw QK output for Attention mode 0 with softcap",
    "url": "https://github.com/onnx/onnx/pull/8715",
    "opened": "2026-10-31"
-  },
-  {
-   "repo": "agno-agi/agno",
-   "title": "fix: stop the background concurrency cache from keeping closed event loops alive",
-   "url": "https://github.com/agno-agi/agno/pull/11324",
-   "opened": "2026-10-27"
-  },
-  {
-   "repo": "pytorch/pytorch",
-   "title": "[nn] Add a dim argument to cross_entropy and CrossEntropyLoss",
-   "url": "https://github.com/pytorch/pytorch/pull/201057",
-   "opened": "2026-10-15"
   }
  ],
  "repositories": [
@@ -173,7 +183,7 @@
    "description": "Private, local-first AI agent: planning, sandboxed tools, four-tier memory, streaming UI and OpenTelemetry. Runs entirely on your machine with Ollama.",
    "language": "Python",
    "stars": 9,
-   "pushed": "2026-12-01"
+   "pushed": "2026-12-03"
   },
   {
    "name": "Skin-Lesion-Segmentation-in-TensorFlow-2.0",
