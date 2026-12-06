@@ -1,17 +1,17 @@
 {
  "schema": 1,
  "about": "Public GitHub activity of github.com/roydonsequeira, written daily for Vaani on roydonsequeira.com. Dates are in India time (UTC+05:30).",
- "as_of": "2026-12-05",
- "generated_at": "2026-12-05T00:59Z",
+ "as_of": "2026-12-06",
+ "generated_at": "2026-12-06T00:04Z",
  "upstream": {
-  "merged": 57,
-  "open": 19,
+  "merged": 58,
+  "open": 20,
   "projects": 10,
   "since": "2026-10-03",
   "by_project": [
    {
     "repo": "career-ops-hq/career-ops",
-    "merged": 35
+    "merged": 36
    },
    {
     "repo": "langchain-ai/deepagents",
@@ -53,6 +53,36 @@
  },
  "days": [
   {
+   "date": "2026-12-06",
+   "merged": [],
+   "opened": [
+    {
+     "repo": "microsoft/PyRIT",
+     "title": "FIX: Resolve environment variable references in MCP configs",
+     "url": "https://github.com/microsoft/PyRIT/pull/4925"
+    }
+   ],
+   "pushed": []
+  },
+  {
+   "date": "2026-12-05",
+   "merged": [
+    {
+     "repo": "career-ops-hq/career-ops",
+     "title": "fix(skill-extract): don't read \"Go above and beyond\" as the Go language",
+     "url": "https://github.com/career-ops-hq/career-ops/pull/8488"
+    }
+   ],
+   "opened": [
+    {
+     "repo": "career-ops-hq/career-ops",
+     "title": "fix(skill-extract): don't read \"Go above and beyond\" as the Go language",
+     "url": "https://github.com/career-ops-hq/career-ops/pull/8488"
+    }
+   ],
+   "pushed": []
+  },
+  {
    "date": "2026-12-04",
    "merged": [
     {
@@ -62,7 +92,12 @@
     }
    ],
    "opened": [],
-   "pushed": []
+   "pushed": [
+    {
+     "repo": "CORTEX-Private-Intelligence-Framework",
+     "pushes": 2
+    }
+   ]
   },
   {
    "date": "2026-12-03",
@@ -119,31 +154,15 @@
      "pushes": 1
     }
    ]
-  },
-  {
-   "date": "2026-11-29",
-   "merged": [
-    {
-     "repo": "career-ops-hq/career-ops",
-     "title": "docs(workday): update the Cloudflare 429 note after the ALPN fix",
-     "url": "https://github.com/career-ops-hq/career-ops/pull/7906"
-    },
-    {
-     "repo": "microsoft/PyRIT",
-     "title": "FIX: Map dotted and over-long MCP tool names to valid tool names",
-     "url": "https://github.com/microsoft/PyRIT/pull/4489"
-    },
-    {
-     "repo": "open-webui/oikb",
-     "title": "fix: let **/ match zero directories in filters and .oikbignore",
-     "url": "https://github.com/open-webui/oikb/pull/138"
-    }
-   ],
-   "opened": [],
-   "pushed": []
   }
  ],
  "open_pull_requests": [
+  {
+   "repo": "microsoft/PyRIT",
+   "title": "FIX: Resolve environment variable references in MCP configs",
+   "url": "https://github.com/microsoft/PyRIT/pull/4925",
+   "opened": "2026-12-06"
+  },
   {
    "repo": "OpenBMB/UltraRAG",
    "title": "fix(prompt): stop HTML-escaping prompt values",
@@ -185,12 +204,6 @@
    "title": "fix(reference): keep raw QK output for Attention mode 0 with softcap",
    "url": "https://github.com/onnx/onnx/pull/8715",
    "opened": "2026-10-31"
-  },
-  {
-   "repo": "agno-agi/agno",
-   "title": "fix: stop the background concurrency cache from keeping closed event loops alive",
-   "url": "https://github.com/agno-agi/agno/pull/11324",
-   "opened": "2026-10-27"
   }
  ],
  "repositories": [
