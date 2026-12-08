@@ -1,12 +1,12 @@
 {
  "schema": 1,
  "about": "Public GitHub activity of github.com/roydonsequeira, written daily for Vaani on roydonsequeira.com. Dates are in India time (UTC+05:30).",
- "as_of": "2026-12-07",
- "generated_at": "2026-12-07T00:14Z",
+ "as_of": "2026-12-08",
+ "generated_at": "2026-12-08T06:06Z",
  "upstream": {
-  "merged": 58,
-  "open": 20,
-  "projects": 10,
+  "merged": 59,
+  "open": 19,
+  "projects": 11,
   "since": "2026-10-03",
   "by_project": [
    {
@@ -48,10 +48,26 @@
    {
     "repo": "pydantic/pydantic-ai",
     "merged": 1
+   },
+   {
+    "repo": "vllm-project/vllm",
+    "merged": 1
    }
   ]
  },
  "days": [
+  {
+   "date": "2026-12-08",
+   "merged": [
+    {
+     "repo": "vllm-project/vllm",
+     "title": "[Bugfix][Frontend] Keep special tokens when truncating from an explicit side",
+     "url": "https://github.com/vllm-project/vllm/pull/61363"
+    }
+   ],
+   "opened": [],
+   "pushed": []
+  },
   {
    "date": "2026-12-06",
    "merged": [],
@@ -143,17 +159,6 @@
     }
    ],
    "pushed": []
-  },
-  {
-   "date": "2026-12-01",
-   "merged": [],
-   "opened": [],
-   "pushed": [
-    {
-     "repo": "CORTEX-Private-Intelligence-Framework",
-     "pushes": 1
-    }
-   ]
   }
  ],
  "open_pull_requests": [
@@ -213,7 +218,7 @@
    "description": "Private, local-first AI agent: planning, sandboxed tools, four-tier memory, streaming UI and OpenTelemetry. Runs entirely on your machine with Ollama.",
    "language": "Python",
    "stars": 9,
-   "pushed": "2026-12-04"
+   "pushed": "2026-12-08"
   },
   {
    "name": "Skin-Lesion-Segmentation-in-TensorFlow-2.0",
