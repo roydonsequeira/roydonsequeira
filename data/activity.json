@@ -1,11 +1,11 @@
 {
  "schema": 1,
  "about": "Public GitHub activity of github.com/roydonsequeira, written daily for Vaani on roydonsequeira.com. Dates are in India time (UTC+05:30).",
- "as_of": "2026-12-08",
- "generated_at": "2026-12-08T06:06Z",
+ "as_of": "2026-12-09",
+ "generated_at": "2026-12-09T03:45Z",
  "upstream": {
   "merged": 59,
-  "open": 19,
+  "open": 22,
   "projects": 11,
   "since": "2026-10-03",
   "by_project": [
@@ -65,7 +65,23 @@
      "url": "https://github.com/vllm-project/vllm/pull/61363"
     }
    ],
-   "opened": [],
+   "opened": [
+    {
+     "repo": "career-ops-hq/career-ops",
+     "title": "fix(patterns): read the verb \"react\" and \"Go above and beyond\" as prose",
+     "url": "https://github.com/career-ops-hq/career-ops/pull/8843"
+    },
+    {
+     "repo": "career-ops-hq/career-ops",
+     "title": "fix(skill-extract): narrow the wrapped-line and abbreviation exceptions",
+     "url": "https://github.com/career-ops-hq/career-ops/pull/8823"
+    },
+    {
+     "repo": "huggingface/transformers",
+     "title": "[serve] Read cached configs as UTF-8 when listing models",
+     "url": "https://github.com/huggingface/transformers/pull/51872"
+    }
+   ],
    "pushed": []
   },
   {
@@ -131,37 +147,27 @@
      "pushes": 2
     }
    ]
-  },
-  {
-   "date": "2026-12-02",
-   "merged": [
-    {
-     "repo": "career-ops-hq/career-ops",
-     "title": "fix(ci): have the rewrite-blocker upgrade leg change hm-audit.md itself",
-     "url": "https://github.com/career-ops-hq/career-ops/pull/8220"
-    },
-    {
-     "repo": "career-ops-hq/career-ops",
-     "title": "fix(jd-skill-gap): don't read a bullet's sentence opener as a skill",
-     "url": "https://github.com/career-ops-hq/career-ops/pull/8218"
-    }
-   ],
-   "opened": [
-    {
-     "repo": "career-ops-hq/career-ops",
-     "title": "fix(ci): have the rewrite-blocker upgrade leg change hm-audit.md itself",
-     "url": "https://github.com/career-ops-hq/career-ops/pull/8220"
-    },
-    {
-     "repo": "career-ops-hq/career-ops",
-     "title": "fix(jd-skill-gap): don't read a bullet's sentence opener as a skill",
-     "url": "https://github.com/career-ops-hq/career-ops/pull/8218"
-    }
-   ],
-   "pushed": []
   }
  ],
  "open_pull_requests": [
+  {
+   "repo": "career-ops-hq/career-ops",
+   "title": "fix(patterns): read the verb \"react\" and \"Go above and beyond\" as prose",
+   "url": "https://github.com/career-ops-hq/career-ops/pull/8843",
+   "opened": "2026-12-08"
+  },
+  {
+   "repo": "career-ops-hq/career-ops",
+   "title": "fix(skill-extract): narrow the wrapped-line and abbreviation exceptions",
+   "url": "https://github.com/career-ops-hq/career-ops/pull/8823",
+   "opened": "2026-12-08"
+  },
+  {
+   "repo": "huggingface/transformers",
+   "title": "[serve] Read cached configs as UTF-8 when listing models",
+   "url": "https://github.com/huggingface/transformers/pull/51872",
+   "opened": "2026-12-08"
+  },
   {
    "repo": "microsoft/PyRIT",
    "title": "FIX: Resolve environment variable references in MCP configs",
@@ -191,24 +197,6 @@
    "title": "fix(judge): ignore ratings inside an unfinished reasoning block",
    "url": "https://github.com/NVIDIA/NeMo-Retriever/pull/2852",
    "opened": "2026-11-13"
-  },
-  {
-   "repo": "pytorch/pytorch",
-   "title": "Use torch.finfo(dtype).eps as F.normalize's default eps",
-   "url": "https://github.com/pytorch/pytorch/pull/204410",
-   "opened": "2026-11-11"
-  },
-  {
-   "repo": "pytorch/pytorch",
-   "title": "[checkpoint] Add register_determinism_check for custom determinism checks",
-   "url": "https://github.com/pytorch/pytorch/pull/203194",
-   "opened": "2026-11-03"
-  },
-  {
-   "repo": "onnx/onnx",
-   "title": "fix(reference): keep raw QK output for Attention mode 0 with softcap",
-   "url": "https://github.com/onnx/onnx/pull/8715",
-   "opened": "2026-10-31"
   }
  ],
  "repositories": [
@@ -217,7 +205,7 @@
    "url": "https://github.com/roydonsequeira/CORTEX-Private-Intelligence-Framework",
    "description": "Private, local-first AI agent: planning, sandboxed tools, four-tier memory, streaming UI and OpenTelemetry. Runs entirely on your machine with Ollama.",
    "language": "Python",
-   "stars": 9,
+   "stars": 10,
    "pushed": "2026-12-08"
   },
   {
