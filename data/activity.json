@@ -1,11 +1,11 @@
 {
  "schema": 1,
  "about": "Public GitHub activity of github.com/roydonsequeira, written daily for Vaani on roydonsequeira.com. Dates are in India time (UTC+05:30).",
- "as_of": "2026-12-09",
- "generated_at": "2026-12-09T03:45Z",
+ "as_of": "2026-12-10",
+ "generated_at": "2026-12-10T07:38Z",
  "upstream": {
-  "merged": 59,
-  "open": 22,
+  "merged": 60,
+  "open": 29,
   "projects": 11,
   "since": "2026-10-03",
   "by_project": [
@@ -22,11 +22,11 @@
     "merged": 5
    },
    {
-    "repo": "StarTrail-org/PixelRAG",
-    "merged": 2
+    "repo": "microsoft/PyRIT",
+    "merged": 3
    },
    {
-    "repo": "microsoft/PyRIT",
+    "repo": "StarTrail-org/PixelRAG",
     "merged": 2
    },
    {
@@ -56,6 +56,66 @@
   ]
  },
  "days": [
+  {
+   "date": "2026-12-10",
+   "merged": [
+    {
+     "repo": "microsoft/PyRIT",
+     "title": "FIX: Resolve environment variable references in MCP configs",
+     "url": "https://github.com/microsoft/PyRIT/pull/4925"
+    }
+   ],
+   "opened": [
+    {
+     "repo": "unslothai/unsloth",
+     "title": "Studio: read Central European, Turkish and Baltic text files saved as ANSI",
+     "url": "https://github.com/unslothai/unsloth/pull/22525"
+    },
+    {
+     "repo": "career-ops-hq/career-ops",
+     "title": "fix(patterns): distinguish DBT therapy from the dbt tool",
+     "url": "https://github.com/career-ops-hq/career-ops/pull/8936"
+    },
+    {
+     "repo": "career-ops-hq/career-ops",
+     "title": "test(cv-facts): use temporary paths for missing config fixtures",
+     "url": "https://github.com/career-ops-hq/career-ops/pull/8934"
+    }
+   ],
+   "pushed": []
+  },
+  {
+   "date": "2026-12-09",
+   "merged": [],
+   "opened": [
+    {
+     "repo": "career-ops-hq/career-ops",
+     "title": "fix(web): capture failed worker streams in bug reports",
+     "url": "https://github.com/career-ops-hq/career-ops/pull/8915"
+    },
+    {
+     "repo": "confident-ai/deepeval",
+     "title": "fix(models): mark Ollama gemma3 4b/12b/27b as multimodal",
+     "url": "https://github.com/confident-ai/deepeval/pull/4024"
+    },
+    {
+     "repo": "stanfordnlp/dspy",
+     "title": "fix(dspy): let Unbatchify and its owner be garbage collected",
+     "url": "https://github.com/stanfordnlp/dspy/pull/11048"
+    },
+    {
+     "repo": "career-ops-hq/career-ops",
+     "title": "fix(openai): default eval and tailor to GPT-6 Luna",
+     "url": "https://github.com/career-ops-hq/career-ops/pull/8889"
+    },
+    {
+     "repo": "career-ops-hq/career-ops",
+     "title": "fix(patterns): ignore point de vue in stack blockers",
+     "url": "https://github.com/career-ops-hq/career-ops/pull/8884"
+    }
+   ],
+   "pushed": []
+  },
   {
    "date": "2026-12-08",
    "merged": [
@@ -130,73 +190,56 @@
      "pushes": 3
     }
    ]
-  },
-  {
-   "date": "2026-12-03",
-   "merged": [],
-   "opened": [
-    {
-     "repo": "career-ops-hq/career-ops",
-     "title": "fix(skill-extract): recognize Jira, Git, Linux, Oracle and Excel",
-     "url": "https://github.com/career-ops-hq/career-ops/pull/8318"
-    }
-   ],
-   "pushed": [
-    {
-     "repo": "CORTEX-Private-Intelligence-Framework",
-     "pushes": 2
-    }
-   ]
   }
  ],
  "open_pull_requests": [
   {
-   "repo": "career-ops-hq/career-ops",
-   "title": "fix(patterns): read the verb \"react\" and \"Go above and beyond\" as prose",
-   "url": "https://github.com/career-ops-hq/career-ops/pull/8843",
-   "opened": "2026-12-08"
+   "repo": "unslothai/unsloth",
+   "title": "Studio: read Central European, Turkish and Baltic text files saved as ANSI",
+   "url": "https://github.com/unslothai/unsloth/pull/22525",
+   "opened": "2026-12-10"
   },
   {
    "repo": "career-ops-hq/career-ops",
-   "title": "fix(skill-extract): narrow the wrapped-line and abbreviation exceptions",
-   "url": "https://github.com/career-ops-hq/career-ops/pull/8823",
-   "opened": "2026-12-08"
+   "title": "fix(patterns): distinguish DBT therapy from the dbt tool",
+   "url": "https://github.com/career-ops-hq/career-ops/pull/8936",
+   "opened": "2026-12-10"
   },
   {
-   "repo": "huggingface/transformers",
-   "title": "[serve] Read cached configs as UTF-8 when listing models",
-   "url": "https://github.com/huggingface/transformers/pull/51872",
-   "opened": "2026-12-08"
+   "repo": "career-ops-hq/career-ops",
+   "title": "test(cv-facts): use temporary paths for missing config fixtures",
+   "url": "https://github.com/career-ops-hq/career-ops/pull/8934",
+   "opened": "2026-12-10"
   },
   {
-   "repo": "microsoft/PyRIT",
-   "title": "FIX: Resolve environment variable references in MCP configs",
-   "url": "https://github.com/microsoft/PyRIT/pull/4925",
-   "opened": "2026-12-06"
+   "repo": "career-ops-hq/career-ops",
+   "title": "fix(web): capture failed worker streams in bug reports",
+   "url": "https://github.com/career-ops-hq/career-ops/pull/8915",
+   "opened": "2026-12-09"
   },
   {
-   "repo": "OpenBMB/UltraRAG",
-   "title": "fix(prompt): stop HTML-escaping prompt values",
-   "url": "https://github.com/OpenBMB/UltraRAG/pull/583",
-   "opened": "2026-11-16"
+   "repo": "confident-ai/deepeval",
+   "title": "fix(models): mark Ollama gemma3 4b/12b/27b as multimodal",
+   "url": "https://github.com/confident-ai/deepeval/pull/4024",
+   "opened": "2026-12-09"
   },
   {
-   "repo": "ray-project/ray",
-   "title": "[data][llm] Add the generation prompt after tool and system messages in ChatTemplateStage",
-   "url": "https://github.com/ray-project/ray/pull/68168",
-   "opened": "2026-11-15"
+   "repo": "stanfordnlp/dspy",
+   "title": "fix(dspy): let Unbatchify and its owner be garbage collected",
+   "url": "https://github.com/stanfordnlp/dspy/pull/11048",
+   "opened": "2026-12-09"
   },
   {
-   "repo": "LazyAGI/LazyLLM",
-   "title": "fix(rag): keep KeywordFilter keywords from leaking between filters",
-   "url": "https://github.com/LazyAGI/LazyLLM/pull/1486",
-   "opened": "2026-11-14"
+   "repo": "career-ops-hq/career-ops",
+   "title": "fix(openai): default eval and tailor to GPT-6 Luna",
+   "url": "https://github.com/career-ops-hq/career-ops/pull/8889",
+   "opened": "2026-12-09"
   },
   {
-   "repo": "NVIDIA/NeMo-Retriever",
-   "title": "fix(judge): ignore ratings inside an unfinished reasoning block",
-   "url": "https://github.com/NVIDIA/NeMo-Retriever/pull/2852",
-   "opened": "2026-11-13"
+   "repo": "career-ops-hq/career-ops",
+   "title": "fix(patterns): ignore point de vue in stack blockers",
+   "url": "https://github.com/career-ops-hq/career-ops/pull/8884",
+   "opened": "2026-12-09"
   }
  ],
  "repositories": [
