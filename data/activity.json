@@ -1,11 +1,11 @@
 {
  "schema": 1,
  "about": "Public GitHub activity of github.com/roydonsequeira, written daily for Vaani on roydonsequeira.com. Dates are in India time (UTC+05:30).",
- "as_of": "2026-12-10",
- "generated_at": "2026-12-10T07:38Z",
+ "as_of": "2026-12-11",
+ "generated_at": "2026-12-11T09:14Z",
  "upstream": {
-  "merged": 60,
-  "open": 29,
+  "merged": 61,
+  "open": 34,
   "projects": 11,
   "since": "2026-10-03",
   "by_project": [
@@ -26,15 +26,15 @@
     "merged": 3
    },
    {
+    "repo": "unslothai/unsloth",
+    "merged": 3
+   },
+   {
     "repo": "StarTrail-org/PixelRAG",
     "merged": 2
    },
    {
     "repo": "open-webui/oikb",
-    "merged": 2
-   },
-   {
-    "repo": "unslothai/unsloth",
     "merged": 2
    },
    {
@@ -57,8 +57,35 @@
  },
  "days": [
   {
+   "date": "2026-12-11",
+   "merged": [],
+   "opened": [
+    {
+     "repo": "career-ops-hq/career-ops",
+     "title": "fix(scan): read two more visa refusals in visa_filter",
+     "url": "https://github.com/career-ops-hq/career-ops/pull/8978"
+    },
+    {
+     "repo": "career-ops-hq/career-ops",
+     "title": "fix(role-clarity): require a name before team, office or unit",
+     "url": "https://github.com/career-ops-hq/career-ops/pull/8976"
+    },
+    {
+     "repo": "career-ops-hq/career-ops",
+     "title": "fix(jd-similarity): split Chinese text into character pairs",
+     "url": "https://github.com/career-ops-hq/career-ops/pull/8975"
+    }
+   ],
+   "pushed": []
+  },
+  {
    "date": "2026-12-10",
    "merged": [
+    {
+     "repo": "unslothai/unsloth",
+     "title": "Studio: read Central European, Turkish and Baltic text files saved as ANSI",
+     "url": "https://github.com/unslothai/unsloth/pull/22525"
+    },
     {
      "repo": "microsoft/PyRIT",
      "title": "FIX: Resolve environment variable references in MCP configs",
@@ -66,6 +93,21 @@
     }
    ],
    "opened": [
+    {
+     "repo": "career-ops-hq/career-ops",
+     "title": "fix(invite-match): find dates after vague scheduling cues",
+     "url": "https://github.com/career-ops-hq/career-ops/pull/8973"
+    },
+    {
+     "repo": "career-ops-hq/career-ops",
+     "title": "docs(cli-flags): clarify which flags accept equals syntax",
+     "url": "https://github.com/career-ops-hq/career-ops/pull/8972"
+    },
+    {
+     "repo": "career-ops-hq/career-ops",
+     "title": "fix(invite-match): read day-first interview dates",
+     "url": "https://github.com/career-ops-hq/career-ops/pull/8969"
+    },
     {
      "repo": "unslothai/unsloth",
      "title": "Studio: read Central European, Turkish and Baltic text files saved as ANSI",
@@ -173,30 +215,43 @@
     }
    ],
    "pushed": []
-  },
-  {
-   "date": "2026-12-04",
-   "merged": [
-    {
-     "repo": "career-ops-hq/career-ops",
-     "title": "fix(skill-extract): recognize Jira, Git, Linux, Oracle and Excel",
-     "url": "https://github.com/career-ops-hq/career-ops/pull/8318"
-    }
-   ],
-   "opened": [],
-   "pushed": [
-    {
-     "repo": "CORTEX-Private-Intelligence-Framework",
-     "pushes": 3
-    }
-   ]
   }
  ],
  "open_pull_requests": [
   {
-   "repo": "unslothai/unsloth",
-   "title": "Studio: read Central European, Turkish and Baltic text files saved as ANSI",
-   "url": "https://github.com/unslothai/unsloth/pull/22525",
+   "repo": "career-ops-hq/career-ops",
+   "title": "fix(scan): read two more visa refusals in visa_filter",
+   "url": "https://github.com/career-ops-hq/career-ops/pull/8978",
+   "opened": "2026-12-11"
+  },
+  {
+   "repo": "career-ops-hq/career-ops",
+   "title": "fix(role-clarity): require a name before team, office or unit",
+   "url": "https://github.com/career-ops-hq/career-ops/pull/8976",
+   "opened": "2026-12-11"
+  },
+  {
+   "repo": "career-ops-hq/career-ops",
+   "title": "fix(jd-similarity): split Chinese text into character pairs",
+   "url": "https://github.com/career-ops-hq/career-ops/pull/8975",
+   "opened": "2026-12-11"
+  },
+  {
+   "repo": "career-ops-hq/career-ops",
+   "title": "fix(invite-match): find dates after vague scheduling cues",
+   "url": "https://github.com/career-ops-hq/career-ops/pull/8973",
+   "opened": "2026-12-10"
+  },
+  {
+   "repo": "career-ops-hq/career-ops",
+   "title": "docs(cli-flags): clarify which flags accept equals syntax",
+   "url": "https://github.com/career-ops-hq/career-ops/pull/8972",
+   "opened": "2026-12-10"
+  },
+  {
+   "repo": "career-ops-hq/career-ops",
+   "title": "fix(invite-match): read day-first interview dates",
+   "url": "https://github.com/career-ops-hq/career-ops/pull/8969",
    "opened": "2026-12-10"
   },
   {
@@ -210,36 +265,6 @@
    "title": "test(cv-facts): use temporary paths for missing config fixtures",
    "url": "https://github.com/career-ops-hq/career-ops/pull/8934",
    "opened": "2026-12-10"
-  },
-  {
-   "repo": "career-ops-hq/career-ops",
-   "title": "fix(web): capture failed worker streams in bug reports",
-   "url": "https://github.com/career-ops-hq/career-ops/pull/8915",
-   "opened": "2026-12-09"
-  },
-  {
-   "repo": "confident-ai/deepeval",
-   "title": "fix(models): mark Ollama gemma3 4b/12b/27b as multimodal",
-   "url": "https://github.com/confident-ai/deepeval/pull/4024",
-   "opened": "2026-12-09"
-  },
-  {
-   "repo": "stanfordnlp/dspy",
-   "title": "fix(dspy): let Unbatchify and its owner be garbage collected",
-   "url": "https://github.com/stanfordnlp/dspy/pull/11048",
-   "opened": "2026-12-09"
-  },
-  {
-   "repo": "career-ops-hq/career-ops",
-   "title": "fix(openai): default eval and tailor to GPT-6 Luna",
-   "url": "https://github.com/career-ops-hq/career-ops/pull/8889",
-   "opened": "2026-12-09"
-  },
-  {
-   "repo": "career-ops-hq/career-ops",
-   "title": "fix(patterns): ignore point de vue in stack blockers",
-   "url": "https://github.com/career-ops-hq/career-ops/pull/8884",
-   "opened": "2026-12-09"
   }
  ],
  "repositories": [
