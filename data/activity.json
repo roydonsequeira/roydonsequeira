@@ -1,17 +1,17 @@
 {
  "schema": 1,
  "about": "Public GitHub activity of github.com/roydonsequeira, written daily for Vaani on roydonsequeira.com. Dates are in India time (UTC+05:30).",
- "as_of": "2026-12-11",
- "generated_at": "2026-12-11T09:14Z",
+ "as_of": "2026-12-12",
+ "generated_at": "2026-12-12T09:35Z",
  "upstream": {
-  "merged": 61,
-  "open": 34,
+  "merged": 69,
+  "open": 33,
   "projects": 11,
   "since": "2026-10-03",
   "by_project": [
    {
     "repo": "career-ops-hq/career-ops",
-    "merged": 36
+    "merged": 44
    },
    {
     "repo": "langchain-ai/deepagents",
@@ -56,6 +56,94 @@
   ]
  },
  "days": [
+  {
+   "date": "2026-12-12",
+   "merged": [
+    {
+     "repo": "career-ops-hq/career-ops",
+     "title": "fix(scan): read two more visa refusals in visa_filter",
+     "url": "https://github.com/career-ops-hq/career-ops/pull/8978"
+    },
+    {
+     "repo": "career-ops-hq/career-ops",
+     "title": "fix(jd-similarity): split Chinese text into character pairs",
+     "url": "https://github.com/career-ops-hq/career-ops/pull/8975"
+    },
+    {
+     "repo": "career-ops-hq/career-ops",
+     "title": "docs(cli-flags): clarify which flags accept equals syntax",
+     "url": "https://github.com/career-ops-hq/career-ops/pull/8972"
+    },
+    {
+     "repo": "career-ops-hq/career-ops",
+     "title": "fix(invite-match): read day-first interview dates",
+     "url": "https://github.com/career-ops-hq/career-ops/pull/8969"
+    },
+    {
+     "repo": "career-ops-hq/career-ops",
+     "title": "fix(patterns): distinguish DBT therapy from the dbt tool",
+     "url": "https://github.com/career-ops-hq/career-ops/pull/8936"
+    },
+    {
+     "repo": "career-ops-hq/career-ops",
+     "title": "test(cv-facts): use temporary paths for missing config fixtures",
+     "url": "https://github.com/career-ops-hq/career-ops/pull/8934"
+    },
+    {
+     "repo": "career-ops-hq/career-ops",
+     "title": "fix(web): capture failed worker streams in bug reports",
+     "url": "https://github.com/career-ops-hq/career-ops/pull/8915"
+    },
+    {
+     "repo": "career-ops-hq/career-ops",
+     "title": "fix(patterns): ignore point de vue in stack blockers",
+     "url": "https://github.com/career-ops-hq/career-ops/pull/8884"
+    }
+   ],
+   "opened": [
+    {
+     "repo": "career-ops-hq/career-ops",
+     "title": "fix(sponsor-check): don't match a name whose filler words the register lacks",
+     "url": "https://github.com/career-ops-hq/career-ops/pull/9060"
+    },
+    {
+     "repo": "career-ops-hq/career-ops",
+     "title": "fix(assessment-log): sort unreadable deadlines last",
+     "url": "https://github.com/career-ops-hq/career-ops/pull/9054"
+    },
+    {
+     "repo": "career-ops-hq/career-ops",
+     "title": "fix(posting-guard): don't flag job titles with Assistant or a follow-us line",
+     "url": "https://github.com/career-ops-hq/career-ops/pull/9052"
+    },
+    {
+     "repo": "unslothai/unsloth",
+     "title": "Studio: leave MathML annotations and media fallback out of knowledge base text",
+     "url": "https://github.com/unslothai/unsloth/pull/23028"
+    },
+    {
+     "repo": "unslothai/unsloth",
+     "title": "Studio: skip MathML alternatives and media fallback in knowledge bases",
+     "url": "https://github.com/unslothai/unsloth/pull/23024"
+    },
+    {
+     "repo": "career-ops-hq/career-ops",
+     "title": "fix(interview-jd-terms): read accented and non-Latin letters as part of a word",
+     "url": "https://github.com/career-ops-hq/career-ops/pull/9051"
+    },
+    {
+     "repo": "career-ops-hq/career-ops",
+     "title": "fix(ics-interview): count calendar days across clock changes",
+     "url": "https://github.com/career-ops-hq/career-ops/pull/9050"
+    },
+    {
+     "repo": "career-ops-hq/career-ops",
+     "title": "fix(relative-age): read French avant-hier as two days",
+     "url": "https://github.com/career-ops-hq/career-ops/pull/9036"
+    }
+   ],
+   "pushed": []
+  },
   {
    "date": "2026-12-11",
    "merged": [],
@@ -197,74 +285,56 @@
     }
    ],
    "pushed": []
-  },
-  {
-   "date": "2026-12-05",
-   "merged": [
-    {
-     "repo": "career-ops-hq/career-ops",
-     "title": "fix(skill-extract): don't read \"Go above and beyond\" as the Go language",
-     "url": "https://github.com/career-ops-hq/career-ops/pull/8488"
-    }
-   ],
-   "opened": [
-    {
-     "repo": "career-ops-hq/career-ops",
-     "title": "fix(skill-extract): don't read \"Go above and beyond\" as the Go language",
-     "url": "https://github.com/career-ops-hq/career-ops/pull/8488"
-    }
-   ],
-   "pushed": []
   }
  ],
  "open_pull_requests": [
   {
    "repo": "career-ops-hq/career-ops",
-   "title": "fix(scan): read two more visa refusals in visa_filter",
-   "url": "https://github.com/career-ops-hq/career-ops/pull/8978",
-   "opened": "2026-12-11"
+   "title": "fix(sponsor-check): don't match a name whose filler words the register lacks",
+   "url": "https://github.com/career-ops-hq/career-ops/pull/9060",
+   "opened": "2026-12-12"
+  },
+  {
+   "repo": "career-ops-hq/career-ops",
+   "title": "fix(assessment-log): sort unreadable deadlines last",
+   "url": "https://github.com/career-ops-hq/career-ops/pull/9054",
+   "opened": "2026-12-12"
+  },
+  {
+   "repo": "career-ops-hq/career-ops",
+   "title": "fix(posting-guard): don't flag job titles with Assistant or a follow-us line",
+   "url": "https://github.com/career-ops-hq/career-ops/pull/9052",
+   "opened": "2026-12-12"
+  },
+  {
+   "repo": "unslothai/unsloth",
+   "title": "Studio: leave MathML annotations and media fallback out of knowledge base text",
+   "url": "https://github.com/unslothai/unsloth/pull/23028",
+   "opened": "2026-12-12"
+  },
+  {
+   "repo": "career-ops-hq/career-ops",
+   "title": "fix(interview-jd-terms): read accented and non-Latin letters as part of a word",
+   "url": "https://github.com/career-ops-hq/career-ops/pull/9051",
+   "opened": "2026-12-12"
+  },
+  {
+   "repo": "career-ops-hq/career-ops",
+   "title": "fix(ics-interview): count calendar days across clock changes",
+   "url": "https://github.com/career-ops-hq/career-ops/pull/9050",
+   "opened": "2026-12-12"
+  },
+  {
+   "repo": "career-ops-hq/career-ops",
+   "title": "fix(relative-age): read French avant-hier as two days",
+   "url": "https://github.com/career-ops-hq/career-ops/pull/9036",
+   "opened": "2026-12-12"
   },
   {
    "repo": "career-ops-hq/career-ops",
    "title": "fix(role-clarity): require a name before team, office or unit",
    "url": "https://github.com/career-ops-hq/career-ops/pull/8976",
    "opened": "2026-12-11"
-  },
-  {
-   "repo": "career-ops-hq/career-ops",
-   "title": "fix(jd-similarity): split Chinese text into character pairs",
-   "url": "https://github.com/career-ops-hq/career-ops/pull/8975",
-   "opened": "2026-12-11"
-  },
-  {
-   "repo": "career-ops-hq/career-ops",
-   "title": "fix(invite-match): find dates after vague scheduling cues",
-   "url": "https://github.com/career-ops-hq/career-ops/pull/8973",
-   "opened": "2026-12-10"
-  },
-  {
-   "repo": "career-ops-hq/career-ops",
-   "title": "docs(cli-flags): clarify which flags accept equals syntax",
-   "url": "https://github.com/career-ops-hq/career-ops/pull/8972",
-   "opened": "2026-12-10"
-  },
-  {
-   "repo": "career-ops-hq/career-ops",
-   "title": "fix(invite-match): read day-first interview dates",
-   "url": "https://github.com/career-ops-hq/career-ops/pull/8969",
-   "opened": "2026-12-10"
-  },
-  {
-   "repo": "career-ops-hq/career-ops",
-   "title": "fix(patterns): distinguish DBT therapy from the dbt tool",
-   "url": "https://github.com/career-ops-hq/career-ops/pull/8936",
-   "opened": "2026-12-10"
-  },
-  {
-   "repo": "career-ops-hq/career-ops",
-   "title": "test(cv-facts): use temporary paths for missing config fixtures",
-   "url": "https://github.com/career-ops-hq/career-ops/pull/8934",
-   "opened": "2026-12-10"
   }
  ],
  "repositories": [
