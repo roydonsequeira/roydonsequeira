@@ -1,17 +1,17 @@
 {
  "schema": 1,
  "about": "Public GitHub activity of github.com/roydonsequeira, written daily for Vaani on roydonsequeira.com. Dates are in India time (UTC+05:30).",
- "as_of": "2026-12-12",
- "generated_at": "2026-12-12T09:35Z",
+ "as_of": "2026-12-13",
+ "generated_at": "2026-12-13T07:34Z",
  "upstream": {
-  "merged": 69,
-  "open": 33,
+  "merged": 73,
+  "open": 32,
   "projects": 11,
   "since": "2026-10-03",
   "by_project": [
    {
     "repo": "career-ops-hq/career-ops",
-    "merged": 44
+    "merged": 48
    },
    {
     "repo": "langchain-ai/deepagents",
@@ -57,8 +57,46 @@
  },
  "days": [
   {
+   "date": "2026-12-13",
+   "merged": [
+    {
+     "repo": "career-ops-hq/career-ops",
+     "title": "fix(skill-extract): narrow the wrapped-line and abbreviation exceptions",
+     "url": "https://github.com/career-ops-hq/career-ops/pull/8823"
+    }
+   ],
+   "opened": [
+    {
+     "repo": "career-ops-hq/career-ops",
+     "title": "fix(role-matcher): keep titles apart that differ by a code with digits",
+     "url": "https://github.com/career-ops-hq/career-ops/pull/9148"
+    },
+    {
+     "repo": "career-ops-hq/career-ops",
+     "title": "fix(closing-soon): keep a December closing date overdue in January",
+     "url": "https://github.com/career-ops-hq/career-ops/pull/9146"
+    },
+    {
+     "repo": "unslothai/unsloth",
+     "title": "Studio: keep EPUB page numbers out of knowledge-base text",
+     "url": "https://github.com/unslothai/unsloth/pull/23239"
+    }
+   ],
+   "pushed": []
+  },
+  {
    "date": "2026-12-12",
    "merged": [
+    {
+     "repo": "career-ops-hq/career-ops",
+     "title": "fix(assessment-log): sort unreadable deadlines last",
+     "url": "https://github.com/career-ops-hq/career-ops/pull/9054"
+    },
+    {
+     "repo": "career-ops-hq/career-ops",
+     "title": "fix(relative-age): read French avant-hier as two days",
+     "url": "https://github.com/career-ops-hq/career-ops/pull/9036"
+    },
     {
      "repo": "career-ops-hq/career-ops",
      "title": "fix(scan): read two more visa refusals in visa_filter",
@@ -68,6 +106,11 @@
      "repo": "career-ops-hq/career-ops",
      "title": "fix(jd-similarity): split Chinese text into character pairs",
      "url": "https://github.com/career-ops-hq/career-ops/pull/8975"
+    },
+    {
+     "repo": "career-ops-hq/career-ops",
+     "title": "fix(invite-match): find dates after vague scheduling cues",
+     "url": "https://github.com/career-ops-hq/career-ops/pull/8973"
     },
     {
      "repo": "career-ops-hq/career-ops",
@@ -83,21 +126,6 @@
      "repo": "career-ops-hq/career-ops",
      "title": "fix(patterns): distinguish DBT therapy from the dbt tool",
      "url": "https://github.com/career-ops-hq/career-ops/pull/8936"
-    },
-    {
-     "repo": "career-ops-hq/career-ops",
-     "title": "test(cv-facts): use temporary paths for missing config fixtures",
-     "url": "https://github.com/career-ops-hq/career-ops/pull/8934"
-    },
-    {
-     "repo": "career-ops-hq/career-ops",
-     "title": "fix(web): capture failed worker streams in bug reports",
-     "url": "https://github.com/career-ops-hq/career-ops/pull/8915"
-    },
-    {
-     "repo": "career-ops-hq/career-ops",
-     "title": "fix(patterns): ignore point de vue in stack blockers",
-     "url": "https://github.com/career-ops-hq/career-ops/pull/8884"
     }
    ],
    "opened": [
@@ -273,31 +301,31 @@
     }
    ],
    "pushed": []
-  },
-  {
-   "date": "2026-12-06",
-   "merged": [],
-   "opened": [
-    {
-     "repo": "microsoft/PyRIT",
-     "title": "FIX: Resolve environment variable references in MCP configs",
-     "url": "https://github.com/microsoft/PyRIT/pull/4925"
-    }
-   ],
-   "pushed": []
   }
  ],
  "open_pull_requests": [
   {
    "repo": "career-ops-hq/career-ops",
-   "title": "fix(sponsor-check): don't match a name whose filler words the register lacks",
-   "url": "https://github.com/career-ops-hq/career-ops/pull/9060",
-   "opened": "2026-12-12"
+   "title": "fix(role-matcher): keep titles apart that differ by a code with digits",
+   "url": "https://github.com/career-ops-hq/career-ops/pull/9148",
+   "opened": "2026-12-13"
   },
   {
    "repo": "career-ops-hq/career-ops",
-   "title": "fix(assessment-log): sort unreadable deadlines last",
-   "url": "https://github.com/career-ops-hq/career-ops/pull/9054",
+   "title": "fix(closing-soon): keep a December closing date overdue in January",
+   "url": "https://github.com/career-ops-hq/career-ops/pull/9146",
+   "opened": "2026-12-13"
+  },
+  {
+   "repo": "unslothai/unsloth",
+   "title": "Studio: keep EPUB page numbers out of knowledge-base text",
+   "url": "https://github.com/unslothai/unsloth/pull/23239",
+   "opened": "2026-12-13"
+  },
+  {
+   "repo": "career-ops-hq/career-ops",
+   "title": "fix(sponsor-check): don't match a name whose filler words the register lacks",
+   "url": "https://github.com/career-ops-hq/career-ops/pull/9060",
    "opened": "2026-12-12"
   },
   {
@@ -323,18 +351,6 @@
    "title": "fix(ics-interview): count calendar days across clock changes",
    "url": "https://github.com/career-ops-hq/career-ops/pull/9050",
    "opened": "2026-12-12"
-  },
-  {
-   "repo": "career-ops-hq/career-ops",
-   "title": "fix(relative-age): read French avant-hier as two days",
-   "url": "https://github.com/career-ops-hq/career-ops/pull/9036",
-   "opened": "2026-12-12"
-  },
-  {
-   "repo": "career-ops-hq/career-ops",
-   "title": "fix(role-clarity): require a name before team, office or unit",
-   "url": "https://github.com/career-ops-hq/career-ops/pull/8976",
-   "opened": "2026-12-11"
   }
  ],
  "repositories": [
