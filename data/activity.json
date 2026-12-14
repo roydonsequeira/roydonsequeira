@@ -1,17 +1,17 @@
 {
  "schema": 1,
  "about": "Public GitHub activity of github.com/roydonsequeira, written daily for Vaani on roydonsequeira.com. Dates are in India time (UTC+05:30).",
- "as_of": "2026-12-13",
- "generated_at": "2026-12-13T07:34Z",
+ "as_of": "2026-12-14",
+ "generated_at": "2026-12-14T07:54Z",
  "upstream": {
-  "merged": 73,
-  "open": 32,
+  "merged": 85,
+  "open": 31,
   "projects": 11,
   "since": "2026-10-03",
   "by_project": [
    {
     "repo": "career-ops-hq/career-ops",
-    "merged": 48
+    "merged": 59
    },
    {
     "repo": "langchain-ai/deepagents",
@@ -22,11 +22,11 @@
     "merged": 5
    },
    {
-    "repo": "microsoft/PyRIT",
-    "merged": 3
+    "repo": "unslothai/unsloth",
+    "merged": 4
    },
    {
-    "repo": "unslothai/unsloth",
+    "repo": "microsoft/PyRIT",
     "merged": 3
    },
    {
@@ -57,15 +57,128 @@
  },
  "days": [
   {
+   "date": "2026-12-14",
+   "merged": [
+    {
+     "repo": "career-ops-hq/career-ops",
+     "title": "fix(shift): read a time with its minutes after a dot",
+     "url": "https://github.com/career-ops-hq/career-ops/pull/9173"
+    },
+    {
+     "repo": "career-ops-hq/career-ops",
+     "title": "fix(role-clarity): keep long all-caps names and a name after OUR",
+     "url": "https://github.com/career-ops-hq/career-ops/pull/9172"
+    },
+    {
+     "repo": "career-ops-hq/career-ops",
+     "title": "fix(comp-fields): read a posting's own pay period words",
+     "url": "https://github.com/career-ops-hq/career-ops/pull/9159"
+    }
+   ],
+   "opened": [
+    {
+     "repo": "career-ops-hq/career-ops",
+     "title": "fix(location): read \"Fully remote\" and \"100% Remote\" as remote",
+     "url": "https://github.com/career-ops-hq/career-ops/pull/9229"
+    },
+    {
+     "repo": "career-ops-hq/career-ops",
+     "title": "fix(comp-fields): read a work schedule as no pay period on every path",
+     "url": "https://github.com/career-ops-hq/career-ops/pull/9226"
+    },
+    {
+     "repo": "career-ops-hq/career-ops",
+     "title": "test(reply-hired): don't write stdin reply-watch never reads",
+     "url": "https://github.com/career-ops-hq/career-ops/pull/9184"
+    },
+    {
+     "repo": "career-ops-hq/career-ops",
+     "title": "fix(cv-facts): read a multiplier written with the multiplication sign",
+     "url": "https://github.com/career-ops-hq/career-ops/pull/9175"
+    },
+    {
+     "repo": "career-ops-hq/career-ops",
+     "title": "fix(shift): read three more negations of a shift word",
+     "url": "https://github.com/career-ops-hq/career-ops/pull/9174"
+    },
+    {
+     "repo": "career-ops-hq/career-ops",
+     "title": "fix(shift): read a time with its minutes after a dot",
+     "url": "https://github.com/career-ops-hq/career-ops/pull/9173"
+    },
+    {
+     "repo": "unslothai/unsloth",
+     "title": "Studio: resume interrupted PyTorch Clef training",
+     "url": "https://github.com/unslothai/unsloth/pull/23380"
+    },
+    {
+     "repo": "career-ops-hq/career-ops",
+     "title": "fix(role-clarity): keep long all-caps names and a name after OUR",
+     "url": "https://github.com/career-ops-hq/career-ops/pull/9172"
+    }
+   ],
+   "pushed": []
+  },
+  {
    "date": "2026-12-13",
    "merged": [
     {
      "repo": "career-ops-hq/career-ops",
-     "title": "fix(skill-extract): narrow the wrapped-line and abbreviation exceptions",
-     "url": "https://github.com/career-ops-hq/career-ops/pull/8823"
+     "title": "fix(role-matcher): keep titles apart that differ by a code with digits",
+     "url": "https://github.com/career-ops-hq/career-ops/pull/9148"
+    },
+    {
+     "repo": "career-ops-hq/career-ops",
+     "title": "fix(closing-soon): keep a December closing date overdue in January",
+     "url": "https://github.com/career-ops-hq/career-ops/pull/9146"
+    },
+    {
+     "repo": "career-ops-hq/career-ops",
+     "title": "fix(sponsor-check): don't match a name whose filler words the register lacks",
+     "url": "https://github.com/career-ops-hq/career-ops/pull/9060"
+    },
+    {
+     "repo": "career-ops-hq/career-ops",
+     "title": "fix(posting-guard): don't flag job titles with Assistant or a follow-us line",
+     "url": "https://github.com/career-ops-hq/career-ops/pull/9052"
+    },
+    {
+     "repo": "unslothai/unsloth",
+     "title": "Studio: leave MathML annotations and media fallback out of knowledge base text",
+     "url": "https://github.com/unslothai/unsloth/pull/23028"
+    },
+    {
+     "repo": "career-ops-hq/career-ops",
+     "title": "fix(interview-jd-terms): read accented and non-Latin letters as part of a word",
+     "url": "https://github.com/career-ops-hq/career-ops/pull/9051"
+    },
+    {
+     "repo": "career-ops-hq/career-ops",
+     "title": "fix(ics-interview): count calendar days across clock changes",
+     "url": "https://github.com/career-ops-hq/career-ops/pull/9050"
+    },
+    {
+     "repo": "career-ops-hq/career-ops",
+     "title": "fix(role-clarity): require a name before team, office or unit",
+     "url": "https://github.com/career-ops-hq/career-ops/pull/8976"
     }
    ],
    "opened": [
+    {
+     "repo": "career-ops-hq/career-ops",
+     "title": "fix(posting-guard): read a verdict tail after Print titles in linear time",
+     "url": "https://github.com/career-ops-hq/career-ops/pull/9171"
+    },
+    {
+     "repo": "unslothai/unsloth",
+     "title": "Studio: keep reference-style citations clickable in research reports",
+     "url": "https://github.com/unslothai/unsloth/pull/23374"
+    },
+    {
+     "repo": "career-ops-hq/career-ops",
+     "title": "fix(comp-fields): read a posting's own pay period words",
+     "url": "https://github.com/career-ops-hq/career-ops/pull/9159"
+    },
     {
      "repo": "career-ops-hq/career-ops",
      "title": "fix(role-matcher): keep titles apart that differ by a code with digits",
@@ -306,51 +419,51 @@
  "open_pull_requests": [
   {
    "repo": "career-ops-hq/career-ops",
-   "title": "fix(role-matcher): keep titles apart that differ by a code with digits",
-   "url": "https://github.com/career-ops-hq/career-ops/pull/9148",
-   "opened": "2026-12-13"
+   "title": "fix(location): read \"Fully remote\" and \"100% Remote\" as remote",
+   "url": "https://github.com/career-ops-hq/career-ops/pull/9229",
+   "opened": "2026-12-14"
   },
   {
    "repo": "career-ops-hq/career-ops",
-   "title": "fix(closing-soon): keep a December closing date overdue in January",
-   "url": "https://github.com/career-ops-hq/career-ops/pull/9146",
+   "title": "fix(comp-fields): read a work schedule as no pay period on every path",
+   "url": "https://github.com/career-ops-hq/career-ops/pull/9226",
+   "opened": "2026-12-14"
+  },
+  {
+   "repo": "career-ops-hq/career-ops",
+   "title": "test(reply-hired): don't write stdin reply-watch never reads",
+   "url": "https://github.com/career-ops-hq/career-ops/pull/9184",
+   "opened": "2026-12-14"
+  },
+  {
+   "repo": "career-ops-hq/career-ops",
+   "title": "fix(cv-facts): read a multiplier written with the multiplication sign",
+   "url": "https://github.com/career-ops-hq/career-ops/pull/9175",
+   "opened": "2026-12-14"
+  },
+  {
+   "repo": "career-ops-hq/career-ops",
+   "title": "fix(shift): read three more negations of a shift word",
+   "url": "https://github.com/career-ops-hq/career-ops/pull/9174",
+   "opened": "2026-12-14"
+  },
+  {
+   "repo": "unslothai/unsloth",
+   "title": "Studio: resume interrupted PyTorch Clef training",
+   "url": "https://github.com/unslothai/unsloth/pull/23380",
+   "opened": "2026-12-14"
+  },
+  {
+   "repo": "career-ops-hq/career-ops",
+   "title": "fix(posting-guard): read a verdict tail after Print titles in linear time",
+   "url": "https://github.com/career-ops-hq/career-ops/pull/9171",
    "opened": "2026-12-13"
   },
   {
    "repo": "unslothai/unsloth",
-   "title": "Studio: keep EPUB page numbers out of knowledge-base text",
-   "url": "https://github.com/unslothai/unsloth/pull/23239",
+   "title": "Studio: keep reference-style citations clickable in research reports",
+   "url": "https://github.com/unslothai/unsloth/pull/23374",
    "opened": "2026-12-13"
-  },
-  {
-   "repo": "career-ops-hq/career-ops",
-   "title": "fix(sponsor-check): don't match a name whose filler words the register lacks",
-   "url": "https://github.com/career-ops-hq/career-ops/pull/9060",
-   "opened": "2026-12-12"
-  },
-  {
-   "repo": "career-ops-hq/career-ops",
-   "title": "fix(posting-guard): don't flag job titles with Assistant or a follow-us line",
-   "url": "https://github.com/career-ops-hq/career-ops/pull/9052",
-   "opened": "2026-12-12"
-  },
-  {
-   "repo": "unslothai/unsloth",
-   "title": "Studio: leave MathML annotations and media fallback out of knowledge base text",
-   "url": "https://github.com/unslothai/unsloth/pull/23028",
-   "opened": "2026-12-12"
-  },
-  {
-   "repo": "career-ops-hq/career-ops",
-   "title": "fix(interview-jd-terms): read accented and non-Latin letters as part of a word",
-   "url": "https://github.com/career-ops-hq/career-ops/pull/9051",
-   "opened": "2026-12-12"
-  },
-  {
-   "repo": "career-ops-hq/career-ops",
-   "title": "fix(ics-interview): count calendar days across clock changes",
-   "url": "https://github.com/career-ops-hq/career-ops/pull/9050",
-   "opened": "2026-12-12"
   }
  ],
  "repositories": [
