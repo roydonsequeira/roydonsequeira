@@ -38,11 +38,11 @@ My open-source project is CORTEX, an agent that runs entirely on your own machin
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/upstream-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="assets/upstream-light.svg">
-    <img alt="85 pull requests merged into 11 open-source projects since October 3, 2026, with 31 more open: career-ops-hq/career-ops 59; langchain-ai/deepagents 6; promptfoo/promptfoo 5; unslothai/unsloth 4; microsoft/PyRIT 3; StarTrail-org/PixelRAG 2; open-webui/oikb 2; future-agi/future-agi 1; langfuse/langfuse 1; pydantic/pydantic-ai 1; vllm-project/vllm 1." src="assets/upstream-dark.svg" width="100%">
+    <img alt="91 pull requests merged into 11 open-source projects since October 3, 2026, with 29 more open: career-ops-hq/career-ops 65; langchain-ai/deepagents 6; promptfoo/promptfoo 5; unslothai/unsloth 4; microsoft/PyRIT 3; StarTrail-org/PixelRAG 2; open-webui/oikb 2; future-agi/future-agi 1; langfuse/langfuse 1; pydantic/pydantic-ai 1; vllm-project/vllm 1." src="assets/upstream-dark.svg" width="100%">
   </picture>
 </a>
 
-<sub>Refreshed daily from the GitHub search API by <a href=".github/workflows/readme-sync.yml">readme-sync</a>. Counts as of 2026-12-14; the chart links to the live list of every merged pull request.</sub>
+<sub>Refreshed daily from the GitHub search API by <a href=".github/workflows/readme-sync.yml">readme-sync</a>. Counts as of 2026-12-15; the chart links to the live list of every merged pull request.</sub>
 <!-- upstream:end -->
 
 <a href="https://roydonsequeira.com">
@@ -113,7 +113,7 @@ cd ui && npm install && npm run dev                   # UI on :3000
 <!-- recent-repos:start -->
 | Project | What it is | Last push |
 | --- | --- | --- |
-| [CORTEX-Private-Intelligence-Framework](https://github.com/roydonsequeira/CORTEX-Private-Intelligence-Framework)<br><sub>Python · 10 stars</sub> | Private, local-first AI agent: planning, sandboxed tools, four-tier memory, streaming UI and OpenTelemetry. Runs entirely on your machine with Ollama. | <code>2026-12-08</code> |
+| [CORTEX-Private-Intelligence-Framework](https://github.com/roydonsequeira/CORTEX-Private-Intelligence-Framework)<br><sub>Python · 10 stars</sub> | Private, local-first AI agent: planning, sandboxed tools, four-tier memory, streaming UI and OpenTelemetry. Runs entirely on your machine with Ollama. | <code>2026-12-15</code> |
 | [Skin-Lesion-Segmentation-in-TensorFlow-2.0](https://github.com/roydonsequeira/Skin-Lesion-Segmentation-in-TensorFlow-2.0)<br><sub>Python</sub> | Skin lesion segmentation on ISIC 2018 using U-Net (PyTorch) and ResU-Net (TensorFlow 2). Final year project. | <code>2026-10-18</code> |
 | [RagChatbot](https://github.com/roydonsequeira/RagChatbot)<br><sub>Python</sub> | Local RAG chatbot: Ollama LLM, ChromaDB vector store, OCR/PDF ingestion, Next.js UI | <code>2026-04-09</code> |
 | [clinicalNote-SOAP](https://github.com/roydonsequeira/clinicalNote-SOAP) | n8n workflows that turn clinical text or voice into structured SOAP notes with a local LLM | <code>2026-03-25</code> |

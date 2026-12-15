@@ -1,17 +1,17 @@
 {
  "schema": 1,
  "about": "Public GitHub activity of github.com/roydonsequeira, written daily for Vaani on roydonsequeira.com. Dates are in India time (UTC+05:30).",
- "as_of": "2026-12-14",
- "generated_at": "2026-12-14T07:54Z",
+ "as_of": "2026-12-15",
+ "generated_at": "2026-12-15T13:56Z",
  "upstream": {
-  "merged": 85,
-  "open": 31,
+  "merged": 91,
+  "open": 29,
   "projects": 11,
   "since": "2026-10-03",
   "by_project": [
    {
     "repo": "career-ops-hq/career-ops",
-    "merged": 59
+    "merged": 65
    },
    {
     "repo": "langchain-ai/deepagents",
@@ -57,8 +57,50 @@
  },
  "days": [
   {
+   "date": "2026-12-15",
+   "merged": [],
+   "opened": [
+    {
+     "repo": "career-ops-hq/career-ops",
+     "title": "fix(relative-age): read fractional posting ages",
+     "url": "https://github.com/career-ops-hq/career-ops/pull/9292"
+    },
+    {
+     "repo": "career-ops-hq/career-ops",
+     "title": "fix(comp-fields): read long runs of blanks, digits and groups in linear time",
+     "url": "https://github.com/career-ops-hq/career-ops/pull/9260"
+    }
+   ],
+   "pushed": []
+  },
+  {
    "date": "2026-12-14",
    "merged": [
+    {
+     "repo": "career-ops-hq/career-ops",
+     "title": "fix(comp-fields): keep a number before a currency sign out of the amount",
+     "url": "https://github.com/career-ops-hq/career-ops/pull/9232"
+    },
+    {
+     "repo": "career-ops-hq/career-ops",
+     "title": "fix(relative-age): read \"the day before yesterday\" as two days",
+     "url": "https://github.com/career-ops-hq/career-ops/pull/9231"
+    },
+    {
+     "repo": "career-ops-hq/career-ops",
+     "title": "fix(location): read \"Fully remote\" and \"100% Remote\" as remote",
+     "url": "https://github.com/career-ops-hq/career-ops/pull/9229"
+    },
+    {
+     "repo": "career-ops-hq/career-ops",
+     "title": "test(reply-hired): don't write stdin reply-watch never reads",
+     "url": "https://github.com/career-ops-hq/career-ops/pull/9184"
+    },
+    {
+     "repo": "career-ops-hq/career-ops",
+     "title": "fix(cv-facts): read a multiplier written with the multiplication sign",
+     "url": "https://github.com/career-ops-hq/career-ops/pull/9175"
+    },
     {
      "repo": "career-ops-hq/career-ops",
      "title": "fix(shift): read a time with its minutes after a dot",
@@ -71,11 +113,31 @@
     },
     {
      "repo": "career-ops-hq/career-ops",
-     "title": "fix(comp-fields): read a posting's own pay period words",
-     "url": "https://github.com/career-ops-hq/career-ops/pull/9159"
+     "title": "fix(posting-guard): read a verdict tail after Print titles in linear time",
+     "url": "https://github.com/career-ops-hq/career-ops/pull/9171"
     }
    ],
    "opened": [
+    {
+     "repo": "career-ops-hq/career-ops",
+     "title": "fix(comp-fields): don't read a sign-on or other bonus figure as the pay",
+     "url": "https://github.com/career-ops-hq/career-ops/pull/9233"
+    },
+    {
+     "repo": "career-ops-hq/career-ops",
+     "title": "fix(comp-fields): keep a number before a currency sign out of the amount",
+     "url": "https://github.com/career-ops-hq/career-ops/pull/9232"
+    },
+    {
+     "repo": "career-ops-hq/career-ops",
+     "title": "fix(relative-age): read \"the day before yesterday\" as two days",
+     "url": "https://github.com/career-ops-hq/career-ops/pull/9231"
+    },
+    {
+     "repo": "career-ops-hq/career-ops",
+     "title": "fix(shift): look up a match's sentence instead of rescanning the text",
+     "url": "https://github.com/career-ops-hq/career-ops/pull/9230"
+    },
     {
      "repo": "career-ops-hq/career-ops",
      "title": "fix(location): read \"Fully remote\" and \"100% Remote\" as remote",
@@ -95,26 +157,6 @@
      "repo": "career-ops-hq/career-ops",
      "title": "fix(cv-facts): read a multiplier written with the multiplication sign",
      "url": "https://github.com/career-ops-hq/career-ops/pull/9175"
-    },
-    {
-     "repo": "career-ops-hq/career-ops",
-     "title": "fix(shift): read three more negations of a shift word",
-     "url": "https://github.com/career-ops-hq/career-ops/pull/9174"
-    },
-    {
-     "repo": "career-ops-hq/career-ops",
-     "title": "fix(shift): read a time with its minutes after a dot",
-     "url": "https://github.com/career-ops-hq/career-ops/pull/9173"
-    },
-    {
-     "repo": "unslothai/unsloth",
-     "title": "Studio: resume interrupted PyTorch Clef training",
-     "url": "https://github.com/unslothai/unsloth/pull/23380"
-    },
-    {
-     "repo": "career-ops-hq/career-ops",
-     "title": "fix(role-clarity): keep long all-caps names and a name after OUR",
-     "url": "https://github.com/career-ops-hq/career-ops/pull/9172"
     }
    ],
    "pushed": []
@@ -386,59 +428,37 @@
     }
    ],
    "pushed": []
-  },
-  {
-   "date": "2026-12-08",
-   "merged": [
-    {
-     "repo": "vllm-project/vllm",
-     "title": "[Bugfix][Frontend] Keep special tokens when truncating from an explicit side",
-     "url": "https://github.com/vllm-project/vllm/pull/61363"
-    }
-   ],
-   "opened": [
-    {
-     "repo": "career-ops-hq/career-ops",
-     "title": "fix(patterns): read the verb \"react\" and \"Go above and beyond\" as prose",
-     "url": "https://github.com/career-ops-hq/career-ops/pull/8843"
-    },
-    {
-     "repo": "career-ops-hq/career-ops",
-     "title": "fix(skill-extract): narrow the wrapped-line and abbreviation exceptions",
-     "url": "https://github.com/career-ops-hq/career-ops/pull/8823"
-    },
-    {
-     "repo": "huggingface/transformers",
-     "title": "[serve] Read cached configs as UTF-8 when listing models",
-     "url": "https://github.com/huggingface/transformers/pull/51872"
-    }
-   ],
-   "pushed": []
   }
  ],
  "open_pull_requests": [
   {
    "repo": "career-ops-hq/career-ops",
-   "title": "fix(location): read \"Fully remote\" and \"100% Remote\" as remote",
-   "url": "https://github.com/career-ops-hq/career-ops/pull/9229",
+   "title": "fix(relative-age): read fractional posting ages",
+   "url": "https://github.com/career-ops-hq/career-ops/pull/9292",
+   "opened": "2026-12-15"
+  },
+  {
+   "repo": "career-ops-hq/career-ops",
+   "title": "fix(comp-fields): read long runs of blanks, digits and groups in linear time",
+   "url": "https://github.com/career-ops-hq/career-ops/pull/9260",
+   "opened": "2026-12-15"
+  },
+  {
+   "repo": "career-ops-hq/career-ops",
+   "title": "fix(comp-fields): don't read a sign-on or other bonus figure as the pay",
+   "url": "https://github.com/career-ops-hq/career-ops/pull/9233",
+   "opened": "2026-12-14"
+  },
+  {
+   "repo": "career-ops-hq/career-ops",
+   "title": "fix(shift): look up a match's sentence instead of rescanning the text",
+   "url": "https://github.com/career-ops-hq/career-ops/pull/9230",
    "opened": "2026-12-14"
   },
   {
    "repo": "career-ops-hq/career-ops",
    "title": "fix(comp-fields): read a work schedule as no pay period on every path",
    "url": "https://github.com/career-ops-hq/career-ops/pull/9226",
-   "opened": "2026-12-14"
-  },
-  {
-   "repo": "career-ops-hq/career-ops",
-   "title": "test(reply-hired): don't write stdin reply-watch never reads",
-   "url": "https://github.com/career-ops-hq/career-ops/pull/9184",
-   "opened": "2026-12-14"
-  },
-  {
-   "repo": "career-ops-hq/career-ops",
-   "title": "fix(cv-facts): read a multiplier written with the multiplication sign",
-   "url": "https://github.com/career-ops-hq/career-ops/pull/9175",
    "opened": "2026-12-14"
   },
   {
@@ -454,12 +474,6 @@
    "opened": "2026-12-14"
   },
   {
-   "repo": "career-ops-hq/career-ops",
-   "title": "fix(posting-guard): read a verdict tail after Print titles in linear time",
-   "url": "https://github.com/career-ops-hq/career-ops/pull/9171",
-   "opened": "2026-12-13"
-  },
-  {
    "repo": "unslothai/unsloth",
    "title": "Studio: keep reference-style citations clickable in research reports",
    "url": "https://github.com/unslothai/unsloth/pull/23374",
@@ -473,7 +487,7 @@
    "description": "Private, local-first AI agent: planning, sandboxed tools, four-tier memory, streaming UI and OpenTelemetry. Runs entirely on your machine with Ollama.",
    "language": "Python",
    "stars": 10,
-   "pushed": "2026-12-08"
+   "pushed": "2026-12-15"
   },
   {
    "name": "Skin-Lesion-Segmentation-in-TensorFlow-2.0",
