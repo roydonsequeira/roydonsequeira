@@ -1,17 +1,21 @@
 {
  "schema": 1,
  "about": "Public GitHub activity of github.com/roydonsequeira, written daily for Vaani on roydonsequeira.com. Dates are in India time (UTC+05:30).",
- "as_of": "2026-12-17",
- "generated_at": "2026-12-17T00:05Z",
+ "as_of": "2026-12-18",
+ "generated_at": "2026-12-17T22:05Z",
  "upstream": {
-  "merged": 92,
-  "open": 33,
+  "merged": 98,
+  "open": 31,
   "projects": 11,
   "since": "2026-10-03",
   "by_project": [
    {
     "repo": "career-ops-hq/career-ops",
-    "merged": 65
+    "merged": 69
+   },
+   {
+    "repo": "unslothai/unsloth",
+    "merged": 7
    },
    {
     "repo": "langchain-ai/deepagents",
@@ -19,10 +23,6 @@
    },
    {
     "repo": "promptfoo/promptfoo",
-    "merged": 5
-   },
-   {
-    "repo": "unslothai/unsloth",
     "merged": 5
    },
    {
@@ -58,8 +58,59 @@
  "days": [
   {
    "date": "2026-12-17",
-   "merged": [],
+   "merged": [
+    {
+     "repo": "unslothai/unsloth",
+     "title": "Studio: honor POSIX classes in linked-folder ignore rules",
+     "url": "https://github.com/unslothai/unsloth/pull/24003"
+    },
+    {
+     "repo": "career-ops-hq/career-ops",
+     "title": "fix(comp-fields): don't read a sign-on or other bonus figure as the pay",
+     "url": "https://github.com/career-ops-hq/career-ops/pull/9233"
+    },
+    {
+     "repo": "career-ops-hq/career-ops",
+     "title": "fix(shift): look up a match's sentence instead of rescanning the text",
+     "url": "https://github.com/career-ops-hq/career-ops/pull/9230"
+    },
+    {
+     "repo": "career-ops-hq/career-ops",
+     "title": "fix(comp-fields): read a work schedule as no pay period on every path",
+     "url": "https://github.com/career-ops-hq/career-ops/pull/9226"
+    },
+    {
+     "repo": "career-ops-hq/career-ops",
+     "title": "fix(shift): read three more negations of a shift word",
+     "url": "https://github.com/career-ops-hq/career-ops/pull/9174"
+    },
+    {
+     "repo": "unslothai/unsloth",
+     "title": "Studio: keep EPUB page numbers out of knowledge-base text",
+     "url": "https://github.com/unslothai/unsloth/pull/23239"
+    }
+   ],
    "opened": [
+    {
+     "repo": "career-ops-hq/career-ops",
+     "title": "fix(employment-type): read inflected forms of the temporary adjectives",
+     "url": "https://github.com/career-ops-hq/career-ops/pull/9390"
+    },
+    {
+     "repo": "career-ops-hq/career-ops",
+     "title": "fix(scan): cancel a local remote marker only when the negation is about it",
+     "url": "https://github.com/career-ops-hq/career-ops/pull/9388"
+    },
+    {
+     "repo": "unslothai/unsloth",
+     "title": "Studio: keep visible text input values in indexed HTML",
+     "url": "https://github.com/unslothai/unsloth/pull/24112"
+    },
+    {
+     "repo": "unslothai/unsloth",
+     "title": "Studio: label indexed video frames with their timestamps",
+     "url": "https://github.com/unslothai/unsloth/pull/24110"
+    },
     {
      "repo": "unslothai/unsloth",
      "title": "Studio: keep research running when the embedder is unavailable",
@@ -371,41 +422,37 @@
     }
    ],
    "pushed": []
-  },
-  {
-   "date": "2026-12-11",
-   "merged": [],
-   "opened": [
-    {
-     "repo": "career-ops-hq/career-ops",
-     "title": "fix(scan): read two more visa refusals in visa_filter",
-     "url": "https://github.com/career-ops-hq/career-ops/pull/8978"
-    },
-    {
-     "repo": "career-ops-hq/career-ops",
-     "title": "fix(role-clarity): require a name before team, office or unit",
-     "url": "https://github.com/career-ops-hq/career-ops/pull/8976"
-    },
-    {
-     "repo": "career-ops-hq/career-ops",
-     "title": "fix(jd-similarity): split Chinese text into character pairs",
-     "url": "https://github.com/career-ops-hq/career-ops/pull/8975"
-    }
-   ],
-   "pushed": []
   }
  ],
  "open_pull_requests": [
   {
-   "repo": "unslothai/unsloth",
-   "title": "Studio: keep research running when the embedder is unavailable",
-   "url": "https://github.com/unslothai/unsloth/pull/24008",
+   "repo": "career-ops-hq/career-ops",
+   "title": "fix(employment-type): read inflected forms of the temporary adjectives",
+   "url": "https://github.com/career-ops-hq/career-ops/pull/9390",
+   "opened": "2026-12-17"
+  },
+  {
+   "repo": "career-ops-hq/career-ops",
+   "title": "fix(scan): cancel a local remote marker only when the negation is about it",
+   "url": "https://github.com/career-ops-hq/career-ops/pull/9388",
    "opened": "2026-12-17"
   },
   {
    "repo": "unslothai/unsloth",
-   "title": "Studio: honor POSIX classes in linked-folder ignore rules",
-   "url": "https://github.com/unslothai/unsloth/pull/24003",
+   "title": "Studio: keep visible text input values in indexed HTML",
+   "url": "https://github.com/unslothai/unsloth/pull/24112",
+   "opened": "2026-12-17"
+  },
+  {
+   "repo": "unslothai/unsloth",
+   "title": "Studio: label indexed video frames with their timestamps",
+   "url": "https://github.com/unslothai/unsloth/pull/24110",
+   "opened": "2026-12-17"
+  },
+  {
+   "repo": "unslothai/unsloth",
+   "title": "Studio: keep research running when the embedder is unavailable",
+   "url": "https://github.com/unslothai/unsloth/pull/24008",
    "opened": "2026-12-17"
   },
   {
@@ -425,24 +472,6 @@
    "title": "fix(relative-age): read fractional posting ages",
    "url": "https://github.com/career-ops-hq/career-ops/pull/9292",
    "opened": "2026-12-15"
-  },
-  {
-   "repo": "career-ops-hq/career-ops",
-   "title": "fix(comp-fields): read long runs of blanks, digits and groups in linear time",
-   "url": "https://github.com/career-ops-hq/career-ops/pull/9260",
-   "opened": "2026-12-15"
-  },
-  {
-   "repo": "career-ops-hq/career-ops",
-   "title": "fix(comp-fields): don't read a sign-on or other bonus figure as the pay",
-   "url": "https://github.com/career-ops-hq/career-ops/pull/9233",
-   "opened": "2026-12-14"
-  },
-  {
-   "repo": "career-ops-hq/career-ops",
-   "title": "fix(shift): look up a match's sentence instead of rescanning the text",
-   "url": "https://github.com/career-ops-hq/career-ops/pull/9230",
-   "opened": "2026-12-14"
   }
  ],
  "repositories": [
