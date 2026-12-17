@@ -1,11 +1,11 @@
 {
  "schema": 1,
  "about": "Public GitHub activity of github.com/roydonsequeira, written daily for Vaani on roydonsequeira.com. Dates are in India time (UTC+05:30).",
- "as_of": "2026-12-16",
- "generated_at": "2026-12-16T08:33Z",
+ "as_of": "2026-12-17",
+ "generated_at": "2026-12-17T00:05Z",
  "upstream": {
-  "merged": 91,
-  "open": 31,
+  "merged": 92,
+  "open": 33,
   "projects": 11,
   "since": "2026-10-03",
   "by_project": [
@@ -23,7 +23,7 @@
    },
    {
     "repo": "unslothai/unsloth",
-    "merged": 4
+    "merged": 5
    },
    {
     "repo": "microsoft/PyRIT",
@@ -57,8 +57,36 @@
  },
  "days": [
   {
-   "date": "2026-12-16",
+   "date": "2026-12-17",
    "merged": [],
+   "opened": [
+    {
+     "repo": "unslothai/unsloth",
+     "title": "Studio: keep research running when the embedder is unavailable",
+     "url": "https://github.com/unslothai/unsloth/pull/24008"
+    },
+    {
+     "repo": "unslothai/unsloth",
+     "title": "Studio: honor POSIX classes in linked-folder ignore rules",
+     "url": "https://github.com/unslothai/unsloth/pull/24003"
+    },
+    {
+     "repo": "unslothai/unsloth",
+     "title": "Studio: skip PDF highlights for ambiguous anchors",
+     "url": "https://github.com/unslothai/unsloth/pull/23999"
+    }
+   ],
+   "pushed": []
+  },
+  {
+   "date": "2026-12-16",
+   "merged": [
+    {
+     "repo": "unslothai/unsloth",
+     "title": "Studio: wait for OCR before retrying linked-folder PDFs",
+     "url": "https://github.com/unslothai/unsloth/pull/23728"
+    }
+   ],
    "opened": [
     {
      "repo": "career-ops-hq/career-ops",
@@ -365,67 +393,31 @@
     }
    ],
    "pushed": []
-  },
-  {
-   "date": "2026-12-10",
-   "merged": [
-    {
-     "repo": "unslothai/unsloth",
-     "title": "Studio: read Central European, Turkish and Baltic text files saved as ANSI",
-     "url": "https://github.com/unslothai/unsloth/pull/22525"
-    },
-    {
-     "repo": "microsoft/PyRIT",
-     "title": "FIX: Resolve environment variable references in MCP configs",
-     "url": "https://github.com/microsoft/PyRIT/pull/4925"
-    }
-   ],
-   "opened": [
-    {
-     "repo": "career-ops-hq/career-ops",
-     "title": "fix(invite-match): find dates after vague scheduling cues",
-     "url": "https://github.com/career-ops-hq/career-ops/pull/8973"
-    },
-    {
-     "repo": "career-ops-hq/career-ops",
-     "title": "docs(cli-flags): clarify which flags accept equals syntax",
-     "url": "https://github.com/career-ops-hq/career-ops/pull/8972"
-    },
-    {
-     "repo": "career-ops-hq/career-ops",
-     "title": "fix(invite-match): read day-first interview dates",
-     "url": "https://github.com/career-ops-hq/career-ops/pull/8969"
-    },
-    {
-     "repo": "unslothai/unsloth",
-     "title": "Studio: read Central European, Turkish and Baltic text files saved as ANSI",
-     "url": "https://github.com/unslothai/unsloth/pull/22525"
-    },
-    {
-     "repo": "career-ops-hq/career-ops",
-     "title": "fix(patterns): distinguish DBT therapy from the dbt tool",
-     "url": "https://github.com/career-ops-hq/career-ops/pull/8936"
-    },
-    {
-     "repo": "career-ops-hq/career-ops",
-     "title": "test(cv-facts): use temporary paths for missing config fixtures",
-     "url": "https://github.com/career-ops-hq/career-ops/pull/8934"
-    }
-   ],
-   "pushed": []
   }
  ],
  "open_pull_requests": [
   {
-   "repo": "career-ops-hq/career-ops",
-   "title": "fix(pay-record): label period_original with the period the parser read",
-   "url": "https://github.com/career-ops-hq/career-ops/pull/9328",
-   "opened": "2026-12-16"
+   "repo": "unslothai/unsloth",
+   "title": "Studio: keep research running when the embedder is unavailable",
+   "url": "https://github.com/unslothai/unsloth/pull/24008",
+   "opened": "2026-12-17"
   },
   {
    "repo": "unslothai/unsloth",
-   "title": "Studio: wait for OCR before retrying linked-folder PDFs",
-   "url": "https://github.com/unslothai/unsloth/pull/23728",
+   "title": "Studio: honor POSIX classes in linked-folder ignore rules",
+   "url": "https://github.com/unslothai/unsloth/pull/24003",
+   "opened": "2026-12-17"
+  },
+  {
+   "repo": "unslothai/unsloth",
+   "title": "Studio: skip PDF highlights for ambiguous anchors",
+   "url": "https://github.com/unslothai/unsloth/pull/23999",
+   "opened": "2026-12-17"
+  },
+  {
+   "repo": "career-ops-hq/career-ops",
+   "title": "fix(pay-record): label period_original with the period the parser read",
+   "url": "https://github.com/career-ops-hq/career-ops/pull/9328",
    "opened": "2026-12-16"
   },
   {
@@ -450,18 +442,6 @@
    "repo": "career-ops-hq/career-ops",
    "title": "fix(shift): look up a match's sentence instead of rescanning the text",
    "url": "https://github.com/career-ops-hq/career-ops/pull/9230",
-   "opened": "2026-12-14"
-  },
-  {
-   "repo": "career-ops-hq/career-ops",
-   "title": "fix(comp-fields): read a work schedule as no pay period on every path",
-   "url": "https://github.com/career-ops-hq/career-ops/pull/9226",
-   "opened": "2026-12-14"
-  },
-  {
-   "repo": "career-ops-hq/career-ops",
-   "title": "fix(shift): read three more negations of a shift word",
-   "url": "https://github.com/career-ops-hq/career-ops/pull/9174",
    "opened": "2026-12-14"
   }
  ],
