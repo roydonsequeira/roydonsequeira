@@ -1,17 +1,17 @@
 {
  "schema": 1,
  "about": "Public GitHub activity of github.com/roydonsequeira, written daily for Vaani on roydonsequeira.com. Dates are in India time (UTC+05:30).",
- "as_of": "2026-12-18",
- "generated_at": "2026-12-17T22:05Z",
+ "as_of": "2026-12-19",
+ "generated_at": "2026-12-18T21:59Z",
  "upstream": {
-  "merged": 98,
-  "open": 31,
+  "merged": 103,
+  "open": 32,
   "projects": 11,
   "since": "2026-10-03",
   "by_project": [
    {
     "repo": "career-ops-hq/career-ops",
-    "merged": 69
+    "merged": 74
    },
    {
     "repo": "unslothai/unsloth",
@@ -56,6 +56,69 @@
   ]
  },
  "days": [
+  {
+   "date": "2026-12-18",
+   "merged": [
+    {
+     "repo": "career-ops-hq/career-ops",
+     "title": "fix(prescore): read a figure followed by a long blank run in linear time",
+     "url": "https://github.com/career-ops-hq/career-ops/pull/9471"
+    },
+    {
+     "repo": "career-ops-hq/career-ops",
+     "title": "fix(salary): read a gross word in front of any annual marker",
+     "url": "https://github.com/career-ops-hq/career-ops/pull/9446"
+    },
+    {
+     "repo": "career-ops-hq/career-ops",
+     "title": "fix(pay-record): label period_original with the period the parser read",
+     "url": "https://github.com/career-ops-hq/career-ops/pull/9328"
+    },
+    {
+     "repo": "career-ops-hq/career-ops",
+     "title": "fix(relative-age): read fractional posting ages",
+     "url": "https://github.com/career-ops-hq/career-ops/pull/9292"
+    },
+    {
+     "repo": "career-ops-hq/career-ops",
+     "title": "fix(comp-fields): read long runs of blanks, digits and groups in linear time",
+     "url": "https://github.com/career-ops-hq/career-ops/pull/9260"
+    }
+   ],
+   "opened": [
+    {
+     "repo": "unslothai/unsloth",
+     "title": "Studio: read spreadsheet numbers to the 15 digits Excel shows",
+     "url": "https://github.com/unslothai/unsloth/pull/24374"
+    },
+    {
+     "repo": "career-ops-hq/career-ops",
+     "title": "fix(prescore): read a figure followed by a long blank run in linear time",
+     "url": "https://github.com/career-ops-hq/career-ops/pull/9471"
+    },
+    {
+     "repo": "unslothai/unsloth",
+     "title": "Studio GRPO: read LaTeX digit-group commas in numeric rewards",
+     "url": "https://github.com/unslothai/unsloth/pull/24366"
+    },
+    {
+     "repo": "career-ops-hq/career-ops",
+     "title": "fix(comp-fields): read the UK pa, pd and ph shorthand after a figure",
+     "url": "https://github.com/career-ops-hq/career-ops/pull/9449"
+    },
+    {
+     "repo": "career-ops-hq/career-ops",
+     "title": "fix(salary): read \"pcm\" and \"per calendar month\" as monthly pay",
+     "url": "https://github.com/career-ops-hq/career-ops/pull/9447"
+    },
+    {
+     "repo": "career-ops-hq/career-ops",
+     "title": "fix(salary): read a gross word in front of any annual marker",
+     "url": "https://github.com/career-ops-hq/career-ops/pull/9446"
+    }
+   ],
+   "pushed": []
+  },
   {
    "date": "2026-12-17",
    "merged": [
@@ -334,97 +397,33 @@
     }
    ],
    "pushed": []
-  },
-  {
-   "date": "2026-12-12",
-   "merged": [
-    {
-     "repo": "career-ops-hq/career-ops",
-     "title": "fix(assessment-log): sort unreadable deadlines last",
-     "url": "https://github.com/career-ops-hq/career-ops/pull/9054"
-    },
-    {
-     "repo": "career-ops-hq/career-ops",
-     "title": "fix(relative-age): read French avant-hier as two days",
-     "url": "https://github.com/career-ops-hq/career-ops/pull/9036"
-    },
-    {
-     "repo": "career-ops-hq/career-ops",
-     "title": "fix(scan): read two more visa refusals in visa_filter",
-     "url": "https://github.com/career-ops-hq/career-ops/pull/8978"
-    },
-    {
-     "repo": "career-ops-hq/career-ops",
-     "title": "fix(jd-similarity): split Chinese text into character pairs",
-     "url": "https://github.com/career-ops-hq/career-ops/pull/8975"
-    },
-    {
-     "repo": "career-ops-hq/career-ops",
-     "title": "fix(invite-match): find dates after vague scheduling cues",
-     "url": "https://github.com/career-ops-hq/career-ops/pull/8973"
-    },
-    {
-     "repo": "career-ops-hq/career-ops",
-     "title": "docs(cli-flags): clarify which flags accept equals syntax",
-     "url": "https://github.com/career-ops-hq/career-ops/pull/8972"
-    },
-    {
-     "repo": "career-ops-hq/career-ops",
-     "title": "fix(invite-match): read day-first interview dates",
-     "url": "https://github.com/career-ops-hq/career-ops/pull/8969"
-    },
-    {
-     "repo": "career-ops-hq/career-ops",
-     "title": "fix(patterns): distinguish DBT therapy from the dbt tool",
-     "url": "https://github.com/career-ops-hq/career-ops/pull/8936"
-    }
-   ],
-   "opened": [
-    {
-     "repo": "career-ops-hq/career-ops",
-     "title": "fix(sponsor-check): don't match a name whose filler words the register lacks",
-     "url": "https://github.com/career-ops-hq/career-ops/pull/9060"
-    },
-    {
-     "repo": "career-ops-hq/career-ops",
-     "title": "fix(assessment-log): sort unreadable deadlines last",
-     "url": "https://github.com/career-ops-hq/career-ops/pull/9054"
-    },
-    {
-     "repo": "career-ops-hq/career-ops",
-     "title": "fix(posting-guard): don't flag job titles with Assistant or a follow-us line",
-     "url": "https://github.com/career-ops-hq/career-ops/pull/9052"
-    },
-    {
-     "repo": "unslothai/unsloth",
-     "title": "Studio: leave MathML annotations and media fallback out of knowledge base text",
-     "url": "https://github.com/unslothai/unsloth/pull/23028"
-    },
-    {
-     "repo": "unslothai/unsloth",
-     "title": "Studio: skip MathML alternatives and media fallback in knowledge bases",
-     "url": "https://github.com/unslothai/unsloth/pull/23024"
-    },
-    {
-     "repo": "career-ops-hq/career-ops",
-     "title": "fix(interview-jd-terms): read accented and non-Latin letters as part of a word",
-     "url": "https://github.com/career-ops-hq/career-ops/pull/9051"
-    },
-    {
-     "repo": "career-ops-hq/career-ops",
-     "title": "fix(ics-interview): count calendar days across clock changes",
-     "url": "https://github.com/career-ops-hq/career-ops/pull/9050"
-    },
-    {
-     "repo": "career-ops-hq/career-ops",
-     "title": "fix(relative-age): read French avant-hier as two days",
-     "url": "https://github.com/career-ops-hq/career-ops/pull/9036"
-    }
-   ],
-   "pushed": []
   }
  ],
  "open_pull_requests": [
+  {
+   "repo": "unslothai/unsloth",
+   "title": "Studio: read spreadsheet numbers to the 15 digits Excel shows",
+   "url": "https://github.com/unslothai/unsloth/pull/24374",
+   "opened": "2026-12-18"
+  },
+  {
+   "repo": "unslothai/unsloth",
+   "title": "Studio GRPO: read LaTeX digit-group commas in numeric rewards",
+   "url": "https://github.com/unslothai/unsloth/pull/24366",
+   "opened": "2026-12-18"
+  },
+  {
+   "repo": "career-ops-hq/career-ops",
+   "title": "fix(comp-fields): read the UK pa, pd and ph shorthand after a figure",
+   "url": "https://github.com/career-ops-hq/career-ops/pull/9449",
+   "opened": "2026-12-18"
+  },
+  {
+   "repo": "career-ops-hq/career-ops",
+   "title": "fix(salary): read \"pcm\" and \"per calendar month\" as monthly pay",
+   "url": "https://github.com/career-ops-hq/career-ops/pull/9447",
+   "opened": "2026-12-18"
+  },
   {
    "repo": "career-ops-hq/career-ops",
    "title": "fix(employment-type): read inflected forms of the temporary adjectives",
@@ -448,30 +447,6 @@
    "title": "Studio: label indexed video frames with their timestamps",
    "url": "https://github.com/unslothai/unsloth/pull/24110",
    "opened": "2026-12-17"
-  },
-  {
-   "repo": "unslothai/unsloth",
-   "title": "Studio: keep research running when the embedder is unavailable",
-   "url": "https://github.com/unslothai/unsloth/pull/24008",
-   "opened": "2026-12-17"
-  },
-  {
-   "repo": "unslothai/unsloth",
-   "title": "Studio: skip PDF highlights for ambiguous anchors",
-   "url": "https://github.com/unslothai/unsloth/pull/23999",
-   "opened": "2026-12-17"
-  },
-  {
-   "repo": "career-ops-hq/career-ops",
-   "title": "fix(pay-record): label period_original with the period the parser read",
-   "url": "https://github.com/career-ops-hq/career-ops/pull/9328",
-   "opened": "2026-12-16"
-  },
-  {
-   "repo": "career-ops-hq/career-ops",
-   "title": "fix(relative-age): read fractional posting ages",
-   "url": "https://github.com/career-ops-hq/career-ops/pull/9292",
-   "opened": "2026-12-15"
   }
  ],
  "repositories": [

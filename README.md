@@ -38,11 +38,11 @@ My open-source project is CORTEX, an agent that runs entirely on your own machin
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/upstream-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="assets/upstream-light.svg">
-    <img alt="98 pull requests merged into 11 open-source projects since October 3, 2026, with 31 more open: career-ops-hq/career-ops 69; unslothai/unsloth 7; langchain-ai/deepagents 6; promptfoo/promptfoo 5; microsoft/PyRIT 3; StarTrail-org/PixelRAG 2; open-webui/oikb 2; future-agi/future-agi 1; langfuse/langfuse 1; pydantic/pydantic-ai 1; vllm-project/vllm 1." src="assets/upstream-dark.svg" width="100%">
+    <img alt="103 pull requests merged into 11 open-source projects since October 3, 2026, with 32 more open: career-ops-hq/career-ops 74; unslothai/unsloth 7; langchain-ai/deepagents 6; promptfoo/promptfoo 5; microsoft/PyRIT 3; StarTrail-org/PixelRAG 2; open-webui/oikb 2; future-agi/future-agi 1; langfuse/langfuse 1; pydantic/pydantic-ai 1; vllm-project/vllm 1." src="assets/upstream-dark.svg" width="100%">
   </picture>
 </a>
 
-<sub>Refreshed daily from the GitHub search API by <a href=".github/workflows/readme-sync.yml">readme-sync</a>. Counts as of 2026-12-17; the chart links to the live list of every merged pull request.</sub>
+<sub>Refreshed daily from the GitHub search API by <a href=".github/workflows/readme-sync.yml">readme-sync</a>. Counts as of 2026-12-18; the chart links to the live list of every merged pull request.</sub>
 <!-- upstream:end -->
 
 <a href="https://roydonsequeira.com">
