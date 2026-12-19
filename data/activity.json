@@ -1,17 +1,17 @@
 {
  "schema": 1,
  "about": "Public GitHub activity of github.com/roydonsequeira, written daily for Vaani on roydonsequeira.com. Dates are in India time (UTC+05:30).",
- "as_of": "2026-12-19",
- "generated_at": "2026-12-18T21:59Z",
+ "as_of": "2026-12-20",
+ "generated_at": "2026-12-19T21:18Z",
  "upstream": {
-  "merged": 103,
-  "open": 32,
+  "merged": 108,
+  "open": 35,
   "projects": 11,
   "since": "2026-10-03",
   "by_project": [
    {
     "repo": "career-ops-hq/career-ops",
-    "merged": 74
+    "merged": 79
    },
    {
     "repo": "unslothai/unsloth",
@@ -56,6 +56,87 @@
   ]
  },
  "days": [
+  {
+   "date": "2026-12-20",
+   "merged": [
+    {
+     "repo": "career-ops-hq/career-ops",
+     "title": "fix(salary): keep a range bound written in full when the other has a unit",
+     "url": "https://github.com/career-ops-hq/career-ops/pull/9565"
+    },
+    {
+     "repo": "career-ops-hq/career-ops",
+     "title": "fix(scan): read a negated \"allowed\" or \"available\" after the remote marker",
+     "url": "https://github.com/career-ops-hq/career-ops/pull/9564"
+    }
+   ],
+   "opened": [
+    {
+     "repo": "career-ops-hq/career-ops",
+     "title": "fix(salary): keep a bound as written when the shared unit cannot apply or ties",
+     "url": "https://github.com/career-ops-hq/career-ops/pull/9568"
+    },
+    {
+     "repo": "career-ops-hq/career-ops",
+     "title": "fix(scan): keep a denial past a clause break from cancelling the marker",
+     "url": "https://github.com/career-ops-hq/career-ops/pull/9567"
+    },
+    {
+     "repo": "career-ops-hq/career-ops",
+     "title": "fix(salary): keep a range bound written in full when the other has a unit",
+     "url": "https://github.com/career-ops-hq/career-ops/pull/9565"
+    },
+    {
+     "repo": "career-ops-hq/career-ops",
+     "title": "fix(scan): read a negated \"allowed\" or \"available\" after the remote marker",
+     "url": "https://github.com/career-ops-hq/career-ops/pull/9564"
+    },
+    {
+     "repo": "unslothai/unsloth",
+     "title": "Studio: validate nested NumPy values as JSON",
+     "url": "https://github.com/unslothai/unsloth/pull/24593"
+    },
+    {
+     "repo": "unslothai/unsloth",
+     "title": "Studio: accept media in the chat RAG files panel",
+     "url": "https://github.com/unslothai/unsloth/pull/24590"
+    }
+   ],
+   "pushed": []
+  },
+  {
+   "date": "2026-12-19",
+   "merged": [
+    {
+     "repo": "career-ops-hq/career-ops",
+     "title": "fix(comp-fields): read the UK pa, pd and ph shorthand after a figure",
+     "url": "https://github.com/career-ops-hq/career-ops/pull/9449"
+    },
+    {
+     "repo": "career-ops-hq/career-ops",
+     "title": "fix(employment-type): read inflected forms of the temporary adjectives",
+     "url": "https://github.com/career-ops-hq/career-ops/pull/9390"
+    },
+    {
+     "repo": "career-ops-hq/career-ops",
+     "title": "fix(scan): cancel a local remote marker only when the negation is about it",
+     "url": "https://github.com/career-ops-hq/career-ops/pull/9388"
+    }
+   ],
+   "opened": [
+    {
+     "repo": "unslothai/unsloth",
+     "title": "Studio GRPO: read scientific notation in numeric rewards",
+     "url": "https://github.com/unslothai/unsloth/pull/24540"
+    },
+    {
+     "repo": "unslothai/unsloth",
+     "title": "Studio: keep OXC warnings from later target columns",
+     "url": "https://github.com/unslothai/unsloth/pull/24539"
+    }
+   ],
+   "pushed": []
+  },
   {
    "date": "2026-12-18",
    "merged": [
@@ -319,87 +400,45 @@
     }
    ],
    "pushed": []
-  },
-  {
-   "date": "2026-12-13",
-   "merged": [
-    {
-     "repo": "career-ops-hq/career-ops",
-     "title": "fix(role-matcher): keep titles apart that differ by a code with digits",
-     "url": "https://github.com/career-ops-hq/career-ops/pull/9148"
-    },
-    {
-     "repo": "career-ops-hq/career-ops",
-     "title": "fix(closing-soon): keep a December closing date overdue in January",
-     "url": "https://github.com/career-ops-hq/career-ops/pull/9146"
-    },
-    {
-     "repo": "career-ops-hq/career-ops",
-     "title": "fix(sponsor-check): don't match a name whose filler words the register lacks",
-     "url": "https://github.com/career-ops-hq/career-ops/pull/9060"
-    },
-    {
-     "repo": "career-ops-hq/career-ops",
-     "title": "fix(posting-guard): don't flag job titles with Assistant or a follow-us line",
-     "url": "https://github.com/career-ops-hq/career-ops/pull/9052"
-    },
-    {
-     "repo": "unslothai/unsloth",
-     "title": "Studio: leave MathML annotations and media fallback out of knowledge base text",
-     "url": "https://github.com/unslothai/unsloth/pull/23028"
-    },
-    {
-     "repo": "career-ops-hq/career-ops",
-     "title": "fix(interview-jd-terms): read accented and non-Latin letters as part of a word",
-     "url": "https://github.com/career-ops-hq/career-ops/pull/9051"
-    },
-    {
-     "repo": "career-ops-hq/career-ops",
-     "title": "fix(ics-interview): count calendar days across clock changes",
-     "url": "https://github.com/career-ops-hq/career-ops/pull/9050"
-    },
-    {
-     "repo": "career-ops-hq/career-ops",
-     "title": "fix(role-clarity): require a name before team, office or unit",
-     "url": "https://github.com/career-ops-hq/career-ops/pull/8976"
-    }
-   ],
-   "opened": [
-    {
-     "repo": "career-ops-hq/career-ops",
-     "title": "fix(posting-guard): read a verdict tail after Print titles in linear time",
-     "url": "https://github.com/career-ops-hq/career-ops/pull/9171"
-    },
-    {
-     "repo": "unslothai/unsloth",
-     "title": "Studio: keep reference-style citations clickable in research reports",
-     "url": "https://github.com/unslothai/unsloth/pull/23374"
-    },
-    {
-     "repo": "career-ops-hq/career-ops",
-     "title": "fix(comp-fields): read a posting's own pay period words",
-     "url": "https://github.com/career-ops-hq/career-ops/pull/9159"
-    },
-    {
-     "repo": "career-ops-hq/career-ops",
-     "title": "fix(role-matcher): keep titles apart that differ by a code with digits",
-     "url": "https://github.com/career-ops-hq/career-ops/pull/9148"
-    },
-    {
-     "repo": "career-ops-hq/career-ops",
-     "title": "fix(closing-soon): keep a December closing date overdue in January",
-     "url": "https://github.com/career-ops-hq/career-ops/pull/9146"
-    },
-    {
-     "repo": "unslothai/unsloth",
-     "title": "Studio: keep EPUB page numbers out of knowledge-base text",
-     "url": "https://github.com/unslothai/unsloth/pull/23239"
-    }
-   ],
-   "pushed": []
   }
  ],
  "open_pull_requests": [
+  {
+   "repo": "career-ops-hq/career-ops",
+   "title": "fix(salary): keep a bound as written when the shared unit cannot apply or ties",
+   "url": "https://github.com/career-ops-hq/career-ops/pull/9568",
+   "opened": "2026-12-20"
+  },
+  {
+   "repo": "career-ops-hq/career-ops",
+   "title": "fix(scan): keep a denial past a clause break from cancelling the marker",
+   "url": "https://github.com/career-ops-hq/career-ops/pull/9567",
+   "opened": "2026-12-20"
+  },
+  {
+   "repo": "unslothai/unsloth",
+   "title": "Studio: validate nested NumPy values as JSON",
+   "url": "https://github.com/unslothai/unsloth/pull/24593",
+   "opened": "2026-12-20"
+  },
+  {
+   "repo": "unslothai/unsloth",
+   "title": "Studio: accept media in the chat RAG files panel",
+   "url": "https://github.com/unslothai/unsloth/pull/24590",
+   "opened": "2026-12-20"
+  },
+  {
+   "repo": "unslothai/unsloth",
+   "title": "Studio GRPO: read scientific notation in numeric rewards",
+   "url": "https://github.com/unslothai/unsloth/pull/24540",
+   "opened": "2026-12-19"
+  },
+  {
+   "repo": "unslothai/unsloth",
+   "title": "Studio: keep OXC warnings from later target columns",
+   "url": "https://github.com/unslothai/unsloth/pull/24539",
+   "opened": "2026-12-19"
+  },
   {
    "repo": "unslothai/unsloth",
    "title": "Studio: read spreadsheet numbers to the 15 digits Excel shows",
@@ -411,42 +450,6 @@
    "title": "Studio GRPO: read LaTeX digit-group commas in numeric rewards",
    "url": "https://github.com/unslothai/unsloth/pull/24366",
    "opened": "2026-12-18"
-  },
-  {
-   "repo": "career-ops-hq/career-ops",
-   "title": "fix(comp-fields): read the UK pa, pd and ph shorthand after a figure",
-   "url": "https://github.com/career-ops-hq/career-ops/pull/9449",
-   "opened": "2026-12-18"
-  },
-  {
-   "repo": "career-ops-hq/career-ops",
-   "title": "fix(salary): read \"pcm\" and \"per calendar month\" as monthly pay",
-   "url": "https://github.com/career-ops-hq/career-ops/pull/9447",
-   "opened": "2026-12-18"
-  },
-  {
-   "repo": "career-ops-hq/career-ops",
-   "title": "fix(employment-type): read inflected forms of the temporary adjectives",
-   "url": "https://github.com/career-ops-hq/career-ops/pull/9390",
-   "opened": "2026-12-17"
-  },
-  {
-   "repo": "career-ops-hq/career-ops",
-   "title": "fix(scan): cancel a local remote marker only when the negation is about it",
-   "url": "https://github.com/career-ops-hq/career-ops/pull/9388",
-   "opened": "2026-12-17"
-  },
-  {
-   "repo": "unslothai/unsloth",
-   "title": "Studio: keep visible text input values in indexed HTML",
-   "url": "https://github.com/unslothai/unsloth/pull/24112",
-   "opened": "2026-12-17"
-  },
-  {
-   "repo": "unslothai/unsloth",
-   "title": "Studio: label indexed video frames with their timestamps",
-   "url": "https://github.com/unslothai/unsloth/pull/24110",
-   "opened": "2026-12-17"
   }
  ],
  "repositories": [
