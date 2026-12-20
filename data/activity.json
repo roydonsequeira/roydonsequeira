@@ -1,21 +1,21 @@
 {
  "schema": 1,
  "about": "Public GitHub activity of github.com/roydonsequeira, written daily for Vaani on roydonsequeira.com. Dates are in India time (UTC+05:30).",
- "as_of": "2026-12-20",
- "generated_at": "2026-12-19T21:18Z",
+ "as_of": "2026-12-21",
+ "generated_at": "2026-12-20T21:37Z",
  "upstream": {
-  "merged": 108,
-  "open": 35,
+  "merged": 111,
+  "open": 32,
   "projects": 11,
   "since": "2026-10-03",
   "by_project": [
    {
     "repo": "career-ops-hq/career-ops",
-    "merged": 79
+    "merged": 81
    },
    {
     "repo": "unslothai/unsloth",
-    "merged": 7
+    "merged": 8
    },
    {
     "repo": "langchain-ai/deepagents",
@@ -57,8 +57,25 @@
  },
  "days": [
   {
+   "date": "2026-12-21",
+   "merged": [
+    {
+     "repo": "career-ops-hq/career-ops",
+     "title": "fix(scan): keep a denial past a clause break from cancelling the marker",
+     "url": "https://github.com/career-ops-hq/career-ops/pull/9567"
+    }
+   ],
+   "opened": [],
+   "pushed": []
+  },
+  {
    "date": "2026-12-20",
    "merged": [
+    {
+     "repo": "career-ops-hq/career-ops",
+     "title": "fix(salary): keep a bound as written when the shared unit cannot apply or ties",
+     "url": "https://github.com/career-ops-hq/career-ops/pull/9568"
+    },
     {
      "repo": "career-ops-hq/career-ops",
      "title": "fix(salary): keep a range bound written in full when the other has a unit",
@@ -68,6 +85,11 @@
      "repo": "career-ops-hq/career-ops",
      "title": "fix(scan): read a negated \"allowed\" or \"available\" after the remote marker",
      "url": "https://github.com/career-ops-hq/career-ops/pull/9564"
+    },
+    {
+     "repo": "unslothai/unsloth",
+     "title": "Studio: accept media in the chat RAG files panel",
+     "url": "https://github.com/unslothai/unsloth/pull/24590"
     }
    ],
    "opened": [
@@ -312,119 +334,13 @@
     }
    ],
    "pushed": []
-  },
-  {
-   "date": "2026-12-14",
-   "merged": [
-    {
-     "repo": "career-ops-hq/career-ops",
-     "title": "fix(comp-fields): keep a number before a currency sign out of the amount",
-     "url": "https://github.com/career-ops-hq/career-ops/pull/9232"
-    },
-    {
-     "repo": "career-ops-hq/career-ops",
-     "title": "fix(relative-age): read \"the day before yesterday\" as two days",
-     "url": "https://github.com/career-ops-hq/career-ops/pull/9231"
-    },
-    {
-     "repo": "career-ops-hq/career-ops",
-     "title": "fix(location): read \"Fully remote\" and \"100% Remote\" as remote",
-     "url": "https://github.com/career-ops-hq/career-ops/pull/9229"
-    },
-    {
-     "repo": "career-ops-hq/career-ops",
-     "title": "test(reply-hired): don't write stdin reply-watch never reads",
-     "url": "https://github.com/career-ops-hq/career-ops/pull/9184"
-    },
-    {
-     "repo": "career-ops-hq/career-ops",
-     "title": "fix(cv-facts): read a multiplier written with the multiplication sign",
-     "url": "https://github.com/career-ops-hq/career-ops/pull/9175"
-    },
-    {
-     "repo": "career-ops-hq/career-ops",
-     "title": "fix(shift): read a time with its minutes after a dot",
-     "url": "https://github.com/career-ops-hq/career-ops/pull/9173"
-    },
-    {
-     "repo": "career-ops-hq/career-ops",
-     "title": "fix(role-clarity): keep long all-caps names and a name after OUR",
-     "url": "https://github.com/career-ops-hq/career-ops/pull/9172"
-    },
-    {
-     "repo": "career-ops-hq/career-ops",
-     "title": "fix(posting-guard): read a verdict tail after Print titles in linear time",
-     "url": "https://github.com/career-ops-hq/career-ops/pull/9171"
-    }
-   ],
-   "opened": [
-    {
-     "repo": "career-ops-hq/career-ops",
-     "title": "fix(comp-fields): don't read a sign-on or other bonus figure as the pay",
-     "url": "https://github.com/career-ops-hq/career-ops/pull/9233"
-    },
-    {
-     "repo": "career-ops-hq/career-ops",
-     "title": "fix(comp-fields): keep a number before a currency sign out of the amount",
-     "url": "https://github.com/career-ops-hq/career-ops/pull/9232"
-    },
-    {
-     "repo": "career-ops-hq/career-ops",
-     "title": "fix(relative-age): read \"the day before yesterday\" as two days",
-     "url": "https://github.com/career-ops-hq/career-ops/pull/9231"
-    },
-    {
-     "repo": "career-ops-hq/career-ops",
-     "title": "fix(shift): look up a match's sentence instead of rescanning the text",
-     "url": "https://github.com/career-ops-hq/career-ops/pull/9230"
-    },
-    {
-     "repo": "career-ops-hq/career-ops",
-     "title": "fix(location): read \"Fully remote\" and \"100% Remote\" as remote",
-     "url": "https://github.com/career-ops-hq/career-ops/pull/9229"
-    },
-    {
-     "repo": "career-ops-hq/career-ops",
-     "title": "fix(comp-fields): read a work schedule as no pay period on every path",
-     "url": "https://github.com/career-ops-hq/career-ops/pull/9226"
-    },
-    {
-     "repo": "career-ops-hq/career-ops",
-     "title": "test(reply-hired): don't write stdin reply-watch never reads",
-     "url": "https://github.com/career-ops-hq/career-ops/pull/9184"
-    },
-    {
-     "repo": "career-ops-hq/career-ops",
-     "title": "fix(cv-facts): read a multiplier written with the multiplication sign",
-     "url": "https://github.com/career-ops-hq/career-ops/pull/9175"
-    }
-   ],
-   "pushed": []
   }
  ],
  "open_pull_requests": [
   {
-   "repo": "career-ops-hq/career-ops",
-   "title": "fix(salary): keep a bound as written when the shared unit cannot apply or ties",
-   "url": "https://github.com/career-ops-hq/career-ops/pull/9568",
-   "opened": "2026-12-20"
-  },
-  {
-   "repo": "career-ops-hq/career-ops",
-   "title": "fix(scan): keep a denial past a clause break from cancelling the marker",
-   "url": "https://github.com/career-ops-hq/career-ops/pull/9567",
-   "opened": "2026-12-20"
-  },
-  {
    "repo": "unslothai/unsloth",
    "title": "Studio: validate nested NumPy values as JSON",
    "url": "https://github.com/unslothai/unsloth/pull/24593",
-   "opened": "2026-12-20"
-  },
-  {
-   "repo": "unslothai/unsloth",
-   "title": "Studio: accept media in the chat RAG files panel",
-   "url": "https://github.com/unslothai/unsloth/pull/24590",
    "opened": "2026-12-20"
   },
   {
@@ -450,6 +366,24 @@
    "title": "Studio GRPO: read LaTeX digit-group commas in numeric rewards",
    "url": "https://github.com/unslothai/unsloth/pull/24366",
    "opened": "2026-12-18"
+  },
+  {
+   "repo": "career-ops-hq/career-ops",
+   "title": "fix(salary): read \"pcm\" and \"per calendar month\" as monthly pay",
+   "url": "https://github.com/career-ops-hq/career-ops/pull/9447",
+   "opened": "2026-12-18"
+  },
+  {
+   "repo": "unslothai/unsloth",
+   "title": "Studio: keep visible text input values in indexed HTML",
+   "url": "https://github.com/unslothai/unsloth/pull/24112",
+   "opened": "2026-12-17"
+  },
+  {
+   "repo": "unslothai/unsloth",
+   "title": "Studio: label indexed video frames with their timestamps",
+   "url": "https://github.com/unslothai/unsloth/pull/24110",
+   "opened": "2026-12-17"
   }
  ],
  "repositories": [
