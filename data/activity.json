@@ -1,17 +1,17 @@
 {
  "schema": 1,
  "about": "Public GitHub activity of github.com/roydonsequeira, written daily for Vaani on roydonsequeira.com. Dates are in India time (UTC+05:30).",
- "as_of": "2026-12-21",
- "generated_at": "2026-12-20T21:37Z",
+ "as_of": "2026-12-22",
+ "generated_at": "2026-12-22T00:36Z",
  "upstream": {
-  "merged": 111,
-  "open": 32,
+  "merged": 112,
+  "open": 33,
   "projects": 11,
   "since": "2026-10-03",
   "by_project": [
    {
     "repo": "career-ops-hq/career-ops",
-    "merged": 81
+    "merged": 82
    },
    {
     "repo": "unslothai/unsloth",
@@ -61,11 +61,27 @@
    "merged": [
     {
      "repo": "career-ops-hq/career-ops",
+     "title": "fix(comp-fields): read \"a year\" after a figure as the pay period",
+     "url": "https://github.com/career-ops-hq/career-ops/pull/9674"
+    },
+    {
+     "repo": "career-ops-hq/career-ops",
      "title": "fix(scan): keep a denial past a clause break from cancelling the marker",
      "url": "https://github.com/career-ops-hq/career-ops/pull/9567"
     }
    ],
-   "opened": [],
+   "opened": [
+    {
+     "repo": "unslothai/unsloth",
+     "title": "Studio: preview dataset folders with an empty first shard",
+     "url": "https://github.com/unslothai/unsloth/pull/24796"
+    },
+    {
+     "repo": "career-ops-hq/career-ops",
+     "title": "fix(comp-fields): read \"a year\" after a figure as the pay period",
+     "url": "https://github.com/career-ops-hq/career-ops/pull/9674"
+    }
+   ],
    "pushed": []
   },
   {
@@ -317,26 +333,15 @@
     }
    ],
    "pushed": []
-  },
-  {
-   "date": "2026-12-15",
-   "merged": [],
-   "opened": [
-    {
-     "repo": "career-ops-hq/career-ops",
-     "title": "fix(relative-age): read fractional posting ages",
-     "url": "https://github.com/career-ops-hq/career-ops/pull/9292"
-    },
-    {
-     "repo": "career-ops-hq/career-ops",
-     "title": "fix(comp-fields): read long runs of blanks, digits and groups in linear time",
-     "url": "https://github.com/career-ops-hq/career-ops/pull/9260"
-    }
-   ],
-   "pushed": []
   }
  ],
  "open_pull_requests": [
+  {
+   "repo": "unslothai/unsloth",
+   "title": "Studio: preview dataset folders with an empty first shard",
+   "url": "https://github.com/unslothai/unsloth/pull/24796",
+   "opened": "2026-12-21"
+  },
   {
    "repo": "unslothai/unsloth",
    "title": "Studio: validate nested NumPy values as JSON",
@@ -377,12 +382,6 @@
    "repo": "unslothai/unsloth",
    "title": "Studio: keep visible text input values in indexed HTML",
    "url": "https://github.com/unslothai/unsloth/pull/24112",
-   "opened": "2026-12-17"
-  },
-  {
-   "repo": "unslothai/unsloth",
-   "title": "Studio: label indexed video frames with their timestamps",
-   "url": "https://github.com/unslothai/unsloth/pull/24110",
    "opened": "2026-12-17"
   }
  ],
