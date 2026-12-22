@@ -1,21 +1,21 @@
 {
  "schema": 1,
  "about": "Public GitHub activity of github.com/roydonsequeira, written daily for Vaani on roydonsequeira.com. Dates are in India time (UTC+05:30).",
- "as_of": "2026-12-22",
- "generated_at": "2026-12-22T00:36Z",
+ "as_of": "2026-12-23",
+ "generated_at": "2026-12-22T23:06Z",
  "upstream": {
-  "merged": 112,
-  "open": 33,
+  "merged": 114,
+  "open": 45,
   "projects": 11,
   "since": "2026-10-03",
   "by_project": [
    {
     "repo": "career-ops-hq/career-ops",
-    "merged": 82
+    "merged": 83
    },
    {
     "repo": "unslothai/unsloth",
-    "merged": 8
+    "merged": 9
    },
    {
     "repo": "langchain-ai/deepagents",
@@ -56,6 +56,102 @@
   ]
  },
  "days": [
+  {
+   "date": "2026-12-23",
+   "merged": [
+    {
+     "repo": "unslothai/unsloth",
+     "title": "Studio GRPO: retain assistant reasoning in prompt history",
+     "url": "https://github.com/unslothai/unsloth/pull/24942"
+    }
+   ],
+   "opened": [
+    {
+     "repo": "career-ops-hq/career-ops",
+     "title": "fix(context-budget): keep a market's own rules when the prompt is trimmed",
+     "url": "https://github.com/career-ops-hq/career-ops/pull/9864"
+    },
+    {
+     "repo": "microsoft/PyRIT",
+     "title": "FIX: End the turn when a tool call can't be sent back to the model",
+     "url": "https://github.com/microsoft/PyRIT/pull/5519"
+    },
+    {
+     "repo": "career-ops-hq/career-ops",
+     "title": "fix(context-budget): estimate tokens by script, not only by length",
+     "url": "https://github.com/career-ops-hq/career-ops/pull/9858"
+    },
+    {
+     "repo": "career-ops-hq/career-ops",
+     "title": "fix(comp-fields): keep local pay periods apart across bands and labels",
+     "url": "https://github.com/career-ops-hq/career-ops/pull/9844"
+    },
+    {
+     "repo": "career-ops-hq/career-ops",
+     "title": "fix(privacy): keep CV links working through redaction and restore",
+     "url": "https://github.com/career-ops-hq/career-ops/pull/9843"
+    }
+   ],
+   "pushed": []
+  },
+  {
+   "date": "2026-12-22",
+   "merged": [
+    {
+     "repo": "career-ops-hq/career-ops",
+     "title": "fix(salary): read \"pcm\" and \"per calendar month\" as monthly pay",
+     "url": "https://github.com/career-ops-hq/career-ops/pull/9447"
+    }
+   ],
+   "opened": [
+    {
+     "repo": "microsoft/PyRIT",
+     "title": "FIX: Pair tool results with the right call when a call ID is reused",
+     "url": "https://github.com/microsoft/PyRIT/pull/5498"
+    },
+    {
+     "repo": "career-ops-hq/career-ops",
+     "title": "fix(privacy): redact a name and phone in every Unicode spelling",
+     "url": "https://github.com/career-ops-hq/career-ops/pull/9749"
+    },
+    {
+     "repo": "microsoft/PyRIT",
+     "title": "FIX: Handle MCP server errors during a tool call",
+     "url": "https://github.com/microsoft/PyRIT/pull/5496"
+    },
+    {
+     "repo": "StarTrail-org/PixelRAG",
+     "title": "fix(index): drop removed documents when an index is rebuilt",
+     "url": "https://github.com/StarTrail-org/PixelRAG/pull/251"
+    },
+    {
+     "repo": "career-ops-hq/career-ops",
+     "title": "fix(company-funded): keep the verb's lead-in out of the company name",
+     "url": "https://github.com/career-ops-hq/career-ops/pull/9747"
+    },
+    {
+     "repo": "career-ops-hq/career-ops",
+     "title": "fix(comp-fields): tie a cap or floor word to the pay figure",
+     "url": "https://github.com/career-ops-hq/career-ops/pull/9746"
+    },
+    {
+     "repo": "career-ops-hq/career-ops",
+     "title": "fix(company-funded): don't report a valuation as the amount raised",
+     "url": "https://github.com/career-ops-hq/career-ops/pull/9744"
+    },
+    {
+     "repo": "unslothai/unsloth",
+     "title": "Studio GRPO: retain assistant reasoning in prompt history",
+     "url": "https://github.com/unslothai/unsloth/pull/24942"
+    }
+   ],
+   "pushed": [
+    {
+     "repo": "CORTEX-Private-Intelligence-Framework",
+     "pushes": 1
+    }
+   ]
+  },
   {
    "date": "2026-12-21",
    "merged": [
@@ -310,79 +406,56 @@
     }
    ],
    "pushed": []
-  },
-  {
-   "date": "2026-12-16",
-   "merged": [
-    {
-     "repo": "unslothai/unsloth",
-     "title": "Studio: wait for OCR before retrying linked-folder PDFs",
-     "url": "https://github.com/unslothai/unsloth/pull/23728"
-    }
-   ],
-   "opened": [
-    {
-     "repo": "career-ops-hq/career-ops",
-     "title": "fix(pay-record): label period_original with the period the parser read",
-     "url": "https://github.com/career-ops-hq/career-ops/pull/9328"
-    },
-    {
-     "repo": "unslothai/unsloth",
-     "title": "Studio: wait for OCR before retrying linked-folder PDFs",
-     "url": "https://github.com/unslothai/unsloth/pull/23728"
-    }
-   ],
-   "pushed": []
   }
  ],
  "open_pull_requests": [
   {
-   "repo": "unslothai/unsloth",
-   "title": "Studio: preview dataset folders with an empty first shard",
-   "url": "https://github.com/unslothai/unsloth/pull/24796",
-   "opened": "2026-12-21"
+   "repo": "career-ops-hq/career-ops",
+   "title": "fix(context-budget): keep a market's own rules when the prompt is trimmed",
+   "url": "https://github.com/career-ops-hq/career-ops/pull/9864",
+   "opened": "2026-12-23"
   },
   {
-   "repo": "unslothai/unsloth",
-   "title": "Studio: validate nested NumPy values as JSON",
-   "url": "https://github.com/unslothai/unsloth/pull/24593",
-   "opened": "2026-12-20"
-  },
-  {
-   "repo": "unslothai/unsloth",
-   "title": "Studio GRPO: read scientific notation in numeric rewards",
-   "url": "https://github.com/unslothai/unsloth/pull/24540",
-   "opened": "2026-12-19"
-  },
-  {
-   "repo": "unslothai/unsloth",
-   "title": "Studio: keep OXC warnings from later target columns",
-   "url": "https://github.com/unslothai/unsloth/pull/24539",
-   "opened": "2026-12-19"
-  },
-  {
-   "repo": "unslothai/unsloth",
-   "title": "Studio: read spreadsheet numbers to the 15 digits Excel shows",
-   "url": "https://github.com/unslothai/unsloth/pull/24374",
-   "opened": "2026-12-18"
-  },
-  {
-   "repo": "unslothai/unsloth",
-   "title": "Studio GRPO: read LaTeX digit-group commas in numeric rewards",
-   "url": "https://github.com/unslothai/unsloth/pull/24366",
-   "opened": "2026-12-18"
+   "repo": "microsoft/PyRIT",
+   "title": "FIX: End the turn when a tool call can't be sent back to the model",
+   "url": "https://github.com/microsoft/PyRIT/pull/5519",
+   "opened": "2026-12-23"
   },
   {
    "repo": "career-ops-hq/career-ops",
-   "title": "fix(salary): read \"pcm\" and \"per calendar month\" as monthly pay",
-   "url": "https://github.com/career-ops-hq/career-ops/pull/9447",
-   "opened": "2026-12-18"
+   "title": "fix(context-budget): estimate tokens by script, not only by length",
+   "url": "https://github.com/career-ops-hq/career-ops/pull/9858",
+   "opened": "2026-12-23"
   },
   {
-   "repo": "unslothai/unsloth",
-   "title": "Studio: keep visible text input values in indexed HTML",
-   "url": "https://github.com/unslothai/unsloth/pull/24112",
-   "opened": "2026-12-17"
+   "repo": "career-ops-hq/career-ops",
+   "title": "fix(comp-fields): keep local pay periods apart across bands and labels",
+   "url": "https://github.com/career-ops-hq/career-ops/pull/9844",
+   "opened": "2026-12-23"
+  },
+  {
+   "repo": "career-ops-hq/career-ops",
+   "title": "fix(privacy): keep CV links working through redaction and restore",
+   "url": "https://github.com/career-ops-hq/career-ops/pull/9843",
+   "opened": "2026-12-23"
+  },
+  {
+   "repo": "microsoft/PyRIT",
+   "title": "FIX: Pair tool results with the right call when a call ID is reused",
+   "url": "https://github.com/microsoft/PyRIT/pull/5498",
+   "opened": "2026-12-22"
+  },
+  {
+   "repo": "career-ops-hq/career-ops",
+   "title": "fix(privacy): redact a name and phone in every Unicode spelling",
+   "url": "https://github.com/career-ops-hq/career-ops/pull/9749",
+   "opened": "2026-12-22"
+  },
+  {
+   "repo": "microsoft/PyRIT",
+   "title": "FIX: Handle MCP server errors during a tool call",
+   "url": "https://github.com/microsoft/PyRIT/pull/5496",
+   "opened": "2026-12-22"
   }
  ],
  "repositories": [
@@ -392,7 +465,7 @@
    "description": "Private, local-first AI agent: planning, sandboxed tools, four-tier memory, streaming UI and OpenTelemetry. Runs entirely on your machine with Ollama.",
    "language": "Python",
    "stars": 10,
-   "pushed": "2026-12-15"
+   "pushed": "2026-12-23"
   },
   {
    "name": "Skin-Lesion-Segmentation-in-TensorFlow-2.0",
