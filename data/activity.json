@@ -1,11 +1,11 @@
 {
  "schema": 1,
  "about": "Public GitHub activity of github.com/roydonsequeira, written daily for Vaani on roydonsequeira.com. Dates are in India time (UTC+05:30).",
- "as_of": "2026-12-23",
- "generated_at": "2026-12-22T23:06Z",
+ "as_of": "2026-12-24",
+ "generated_at": "2026-12-23T22:56Z",
  "upstream": {
-  "merged": 114,
-  "open": 45,
+  "merged": 115,
+  "open": 53,
   "projects": 11,
   "since": "2026-10-03",
   "by_project": [
@@ -15,7 +15,7 @@
    },
    {
     "repo": "unslothai/unsloth",
-    "merged": 9
+    "merged": 10
    },
    {
     "repo": "langchain-ai/deepagents",
@@ -57,39 +57,71 @@
  },
  "days": [
   {
+   "date": "2026-12-24",
+   "merged": [],
+   "opened": [
+    {
+     "repo": "langchain-ai/deepagents",
+     "title": "fix(code): open local links to a section of a page",
+     "url": "https://github.com/langchain-ai/deepagents/pull/8853"
+    }
+   ],
+   "pushed": []
+  },
+  {
    "date": "2026-12-23",
    "merged": [
     {
      "repo": "unslothai/unsloth",
      "title": "Studio GRPO: retain assistant reasoning in prompt history",
      "url": "https://github.com/unslothai/unsloth/pull/24942"
+    },
+    {
+     "repo": "unslothai/unsloth",
+     "title": "Studio GRPO: read scientific notation in numeric rewards",
+     "url": "https://github.com/unslothai/unsloth/pull/24540"
     }
    ],
    "opened": [
     {
      "repo": "career-ops-hq/career-ops",
-     "title": "fix(context-budget): keep a market's own rules when the prompt is trimmed",
-     "url": "https://github.com/career-ops-hq/career-ops/pull/9864"
+     "title": "fix(eval): read the verdict from a report without the summary block",
+     "url": "https://github.com/career-ops-hq/career-ops/pull/9951"
     },
     {
-     "repo": "microsoft/PyRIT",
-     "title": "FIX: End the turn when a tool call can't be sent back to the model",
-     "url": "https://github.com/microsoft/PyRIT/pull/5519"
+     "repo": "StarTrail-org/PixelRAG",
+     "title": "fix(index): re-render local documents edited since the last build",
+     "url": "https://github.com/StarTrail-org/PixelRAG/pull/261"
+    },
+    {
+     "repo": "unslothai/unsloth",
+     "title": "Studio: preserve Codex MCP server working directories",
+     "url": "https://github.com/unslothai/unsloth/pull/25500"
+    },
+    {
+     "repo": "unslothai/unsloth",
+     "title": "Studio: route QwenCloud Token Plan keys to their endpoint",
+     "url": "https://github.com/unslothai/unsloth/pull/25496"
     },
     {
      "repo": "career-ops-hq/career-ops",
-     "title": "fix(context-budget): estimate tokens by script, not only by length",
-     "url": "https://github.com/career-ops-hq/career-ops/pull/9858"
+     "title": "fix(eval): keep a posted salary the pay check did not recognise",
+     "url": "https://github.com/career-ops-hq/career-ops/pull/9931"
     },
     {
      "repo": "career-ops-hq/career-ops",
-     "title": "fix(comp-fields): keep local pay periods apart across bands and labels",
-     "url": "https://github.com/career-ops-hq/career-ops/pull/9844"
+     "title": "fix(eval-golden): grade the answer's verdict, not a draft in the reasoning",
+     "url": "https://github.com/career-ops-hq/career-ops/pull/9927"
     },
     {
      "repo": "career-ops-hq/career-ops",
-     "title": "fix(privacy): keep CV links working through redaction and restore",
-     "url": "https://github.com/career-ops-hq/career-ops/pull/9843"
+     "title": "fix(eval): read the verdict from the answer, not from the model's reasoning",
+     "url": "https://github.com/career-ops-hq/career-ops/pull/9925"
+    },
+    {
+     "repo": "vllm-project/vllm",
+     "title": "[Bugfix][Pooling] Preserve tokenizer-added tokens in chunked embeddings",
+     "url": "https://github.com/vllm-project/vllm/pull/77159"
     }
    ],
    "pushed": []
@@ -333,129 +365,56 @@
     }
    ],
    "pushed": []
-  },
-  {
-   "date": "2026-12-17",
-   "merged": [
-    {
-     "repo": "unslothai/unsloth",
-     "title": "Studio: honor POSIX classes in linked-folder ignore rules",
-     "url": "https://github.com/unslothai/unsloth/pull/24003"
-    },
-    {
-     "repo": "career-ops-hq/career-ops",
-     "title": "fix(comp-fields): don't read a sign-on or other bonus figure as the pay",
-     "url": "https://github.com/career-ops-hq/career-ops/pull/9233"
-    },
-    {
-     "repo": "career-ops-hq/career-ops",
-     "title": "fix(shift): look up a match's sentence instead of rescanning the text",
-     "url": "https://github.com/career-ops-hq/career-ops/pull/9230"
-    },
-    {
-     "repo": "career-ops-hq/career-ops",
-     "title": "fix(comp-fields): read a work schedule as no pay period on every path",
-     "url": "https://github.com/career-ops-hq/career-ops/pull/9226"
-    },
-    {
-     "repo": "career-ops-hq/career-ops",
-     "title": "fix(shift): read three more negations of a shift word",
-     "url": "https://github.com/career-ops-hq/career-ops/pull/9174"
-    },
-    {
-     "repo": "unslothai/unsloth",
-     "title": "Studio: keep EPUB page numbers out of knowledge-base text",
-     "url": "https://github.com/unslothai/unsloth/pull/23239"
-    }
-   ],
-   "opened": [
-    {
-     "repo": "career-ops-hq/career-ops",
-     "title": "fix(employment-type): read inflected forms of the temporary adjectives",
-     "url": "https://github.com/career-ops-hq/career-ops/pull/9390"
-    },
-    {
-     "repo": "career-ops-hq/career-ops",
-     "title": "fix(scan): cancel a local remote marker only when the negation is about it",
-     "url": "https://github.com/career-ops-hq/career-ops/pull/9388"
-    },
-    {
-     "repo": "unslothai/unsloth",
-     "title": "Studio: keep visible text input values in indexed HTML",
-     "url": "https://github.com/unslothai/unsloth/pull/24112"
-    },
-    {
-     "repo": "unslothai/unsloth",
-     "title": "Studio: label indexed video frames with their timestamps",
-     "url": "https://github.com/unslothai/unsloth/pull/24110"
-    },
-    {
-     "repo": "unslothai/unsloth",
-     "title": "Studio: keep research running when the embedder is unavailable",
-     "url": "https://github.com/unslothai/unsloth/pull/24008"
-    },
-    {
-     "repo": "unslothai/unsloth",
-     "title": "Studio: honor POSIX classes in linked-folder ignore rules",
-     "url": "https://github.com/unslothai/unsloth/pull/24003"
-    },
-    {
-     "repo": "unslothai/unsloth",
-     "title": "Studio: skip PDF highlights for ambiguous anchors",
-     "url": "https://github.com/unslothai/unsloth/pull/23999"
-    }
-   ],
-   "pushed": []
   }
  ],
  "open_pull_requests": [
   {
-   "repo": "career-ops-hq/career-ops",
-   "title": "fix(context-budget): keep a market's own rules when the prompt is trimmed",
-   "url": "https://github.com/career-ops-hq/career-ops/pull/9864",
-   "opened": "2026-12-23"
-  },
-  {
-   "repo": "microsoft/PyRIT",
-   "title": "FIX: End the turn when a tool call can't be sent back to the model",
-   "url": "https://github.com/microsoft/PyRIT/pull/5519",
-   "opened": "2026-12-23"
+   "repo": "langchain-ai/deepagents",
+   "title": "fix(code): open local links to a section of a page",
+   "url": "https://github.com/langchain-ai/deepagents/pull/8853",
+   "opened": "2026-12-24"
   },
   {
    "repo": "career-ops-hq/career-ops",
-   "title": "fix(context-budget): estimate tokens by script, not only by length",
-   "url": "https://github.com/career-ops-hq/career-ops/pull/9858",
+   "title": "fix(eval): read the verdict from a report without the summary block",
+   "url": "https://github.com/career-ops-hq/career-ops/pull/9951",
+   "opened": "2026-12-23"
+  },
+  {
+   "repo": "StarTrail-org/PixelRAG",
+   "title": "fix(index): re-render local documents edited since the last build",
+   "url": "https://github.com/StarTrail-org/PixelRAG/pull/261",
+   "opened": "2026-12-23"
+  },
+  {
+   "repo": "unslothai/unsloth",
+   "title": "Studio: preserve Codex MCP server working directories",
+   "url": "https://github.com/unslothai/unsloth/pull/25500",
+   "opened": "2026-12-23"
+  },
+  {
+   "repo": "unslothai/unsloth",
+   "title": "Studio: route QwenCloud Token Plan keys to their endpoint",
+   "url": "https://github.com/unslothai/unsloth/pull/25496",
    "opened": "2026-12-23"
   },
   {
    "repo": "career-ops-hq/career-ops",
-   "title": "fix(comp-fields): keep local pay periods apart across bands and labels",
-   "url": "https://github.com/career-ops-hq/career-ops/pull/9844",
+   "title": "fix(eval): keep a posted salary the pay check did not recognise",
+   "url": "https://github.com/career-ops-hq/career-ops/pull/9931",
    "opened": "2026-12-23"
   },
   {
    "repo": "career-ops-hq/career-ops",
-   "title": "fix(privacy): keep CV links working through redaction and restore",
-   "url": "https://github.com/career-ops-hq/career-ops/pull/9843",
+   "title": "fix(eval-golden): grade the answer's verdict, not a draft in the reasoning",
+   "url": "https://github.com/career-ops-hq/career-ops/pull/9927",
    "opened": "2026-12-23"
   },
   {
-   "repo": "microsoft/PyRIT",
-   "title": "FIX: Pair tool results with the right call when a call ID is reused",
-   "url": "https://github.com/microsoft/PyRIT/pull/5498",
-   "opened": "2026-12-22"
-  },
-  {
    "repo": "career-ops-hq/career-ops",
-   "title": "fix(privacy): redact a name and phone in every Unicode spelling",
-   "url": "https://github.com/career-ops-hq/career-ops/pull/9749",
-   "opened": "2026-12-22"
-  },
-  {
-   "repo": "microsoft/PyRIT",
-   "title": "FIX: Handle MCP server errors during a tool call",
-   "url": "https://github.com/microsoft/PyRIT/pull/5496",
-   "opened": "2026-12-22"
+   "title": "fix(eval): read the verdict from the answer, not from the model's reasoning",
+   "url": "https://github.com/career-ops-hq/career-ops/pull/9925",
+   "opened": "2026-12-23"
   }
  ],
  "repositories": [
@@ -465,7 +424,7 @@
    "description": "Private, local-first AI agent: planning, sandboxed tools, four-tier memory, streaming UI and OpenTelemetry. Runs entirely on your machine with Ollama.",
    "language": "Python",
    "stars": 10,
-   "pushed": "2026-12-23"
+   "pushed": "2026-12-24"
   },
   {
    "name": "Skin-Lesion-Segmentation-in-TensorFlow-2.0",
