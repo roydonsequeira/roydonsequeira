@@ -1,11 +1,11 @@
 {
  "schema": 1,
  "about": "Public GitHub activity of github.com/roydonsequeira, written daily for Vaani on roydonsequeira.com. Dates are in India time (UTC+05:30).",
- "as_of": "2026-12-24",
- "generated_at": "2026-12-23T22:56Z",
+ "as_of": "2026-12-25",
+ "generated_at": "2026-12-24T22:54Z",
  "upstream": {
   "merged": 115,
-  "open": 53,
+  "open": 65,
   "projects": 11,
   "since": "2026-10-03",
   "by_project": [
@@ -62,11 +62,51 @@
    "opened": [
     {
      "repo": "langchain-ai/deepagents",
-     "title": "fix(code): open local links to a section of a page",
-     "url": "https://github.com/langchain-ai/deepagents/pull/8853"
+     "title": "fix(sdk): keep the latest user request in the rubric grader transcript",
+     "url": "https://github.com/langchain-ai/deepagents/pull/8859"
+    },
+    {
+     "repo": "microsoft/PyRIT",
+     "title": "FIX: Don't force the JSON tool call when Claude rejects it",
+     "url": "https://github.com/microsoft/PyRIT/pull/5624"
+    },
+    {
+     "repo": "career-ops-hq/career-ops",
+     "title": "fix(openrouter): don't blacklist models for a limit on the account",
+     "url": "https://github.com/career-ops-hq/career-ops/pull/10039"
+    },
+    {
+     "repo": "career-ops-hq/career-ops",
+     "title": "fix(gemini): size the output cap for a full report and name a cut-off reply",
+     "url": "https://github.com/career-ops-hq/career-ops/pull/10032"
+    },
+    {
+     "repo": "career-ops-hq/career-ops",
+     "title": "fix(merge-tracker): keep a known employer when a re-evaluation cannot name it",
+     "url": "https://github.com/career-ops-hq/career-ops/pull/10028"
+    },
+    {
+     "repo": "langchain-ai/deepagents",
+     "title": "fix(sdk): allow `compact_conversation` when the model reports no usage",
+     "url": "https://github.com/langchain-ai/deepagents/pull/8857"
+    },
+    {
+     "repo": "langchain-ai/deepagents",
+     "title": "fix(sdk): skip version-control directories in local `grep` without ripgrep",
+     "url": "https://github.com/langchain-ai/deepagents/pull/8854"
+    },
+    {
+     "repo": "vllm-project/vllm",
+     "title": "[Bugfix][Metrics] Keep the stats line at INFO while requests are unfinished",
+     "url": "https://github.com/vllm-project/vllm/pull/77422"
     }
    ],
-   "pushed": []
+   "pushed": [
+    {
+     "repo": "CORTEX-Private-Intelligence-Framework",
+     "pushes": 4
+    }
+   ]
   },
   {
    "date": "2026-12-23",
@@ -124,7 +164,12 @@
      "url": "https://github.com/vllm-project/vllm/pull/77159"
     }
    ],
-   "pushed": []
+   "pushed": [
+    {
+     "repo": "CORTEX-Private-Intelligence-Framework",
+     "pushes": 3
+    }
+   ]
   },
   {
    "date": "2026-12-22",
@@ -177,12 +222,7 @@
      "url": "https://github.com/unslothai/unsloth/pull/24942"
     }
    ],
-   "pushed": [
-    {
-     "repo": "CORTEX-Private-Intelligence-Framework",
-     "pushes": 1
-    }
-   ]
+   "pushed": []
   },
   {
    "date": "2026-12-21",
@@ -302,119 +342,56 @@
     }
    ],
    "pushed": []
-  },
-  {
-   "date": "2026-12-18",
-   "merged": [
-    {
-     "repo": "career-ops-hq/career-ops",
-     "title": "fix(prescore): read a figure followed by a long blank run in linear time",
-     "url": "https://github.com/career-ops-hq/career-ops/pull/9471"
-    },
-    {
-     "repo": "career-ops-hq/career-ops",
-     "title": "fix(salary): read a gross word in front of any annual marker",
-     "url": "https://github.com/career-ops-hq/career-ops/pull/9446"
-    },
-    {
-     "repo": "career-ops-hq/career-ops",
-     "title": "fix(pay-record): label period_original with the period the parser read",
-     "url": "https://github.com/career-ops-hq/career-ops/pull/9328"
-    },
-    {
-     "repo": "career-ops-hq/career-ops",
-     "title": "fix(relative-age): read fractional posting ages",
-     "url": "https://github.com/career-ops-hq/career-ops/pull/9292"
-    },
-    {
-     "repo": "career-ops-hq/career-ops",
-     "title": "fix(comp-fields): read long runs of blanks, digits and groups in linear time",
-     "url": "https://github.com/career-ops-hq/career-ops/pull/9260"
-    }
-   ],
-   "opened": [
-    {
-     "repo": "unslothai/unsloth",
-     "title": "Studio: read spreadsheet numbers to the 15 digits Excel shows",
-     "url": "https://github.com/unslothai/unsloth/pull/24374"
-    },
-    {
-     "repo": "career-ops-hq/career-ops",
-     "title": "fix(prescore): read a figure followed by a long blank run in linear time",
-     "url": "https://github.com/career-ops-hq/career-ops/pull/9471"
-    },
-    {
-     "repo": "unslothai/unsloth",
-     "title": "Studio GRPO: read LaTeX digit-group commas in numeric rewards",
-     "url": "https://github.com/unslothai/unsloth/pull/24366"
-    },
-    {
-     "repo": "career-ops-hq/career-ops",
-     "title": "fix(comp-fields): read the UK pa, pd and ph shorthand after a figure",
-     "url": "https://github.com/career-ops-hq/career-ops/pull/9449"
-    },
-    {
-     "repo": "career-ops-hq/career-ops",
-     "title": "fix(salary): read \"pcm\" and \"per calendar month\" as monthly pay",
-     "url": "https://github.com/career-ops-hq/career-ops/pull/9447"
-    },
-    {
-     "repo": "career-ops-hq/career-ops",
-     "title": "fix(salary): read a gross word in front of any annual marker",
-     "url": "https://github.com/career-ops-hq/career-ops/pull/9446"
-    }
-   ],
-   "pushed": []
   }
  ],
  "open_pull_requests": [
   {
    "repo": "langchain-ai/deepagents",
-   "title": "fix(code): open local links to a section of a page",
-   "url": "https://github.com/langchain-ai/deepagents/pull/8853",
+   "title": "fix(sdk): keep the latest user request in the rubric grader transcript",
+   "url": "https://github.com/langchain-ai/deepagents/pull/8859",
+   "opened": "2026-12-24"
+  },
+  {
+   "repo": "microsoft/PyRIT",
+   "title": "FIX: Don't force the JSON tool call when Claude rejects it",
+   "url": "https://github.com/microsoft/PyRIT/pull/5624",
    "opened": "2026-12-24"
   },
   {
    "repo": "career-ops-hq/career-ops",
-   "title": "fix(eval): read the verdict from a report without the summary block",
-   "url": "https://github.com/career-ops-hq/career-ops/pull/9951",
-   "opened": "2026-12-23"
-  },
-  {
-   "repo": "StarTrail-org/PixelRAG",
-   "title": "fix(index): re-render local documents edited since the last build",
-   "url": "https://github.com/StarTrail-org/PixelRAG/pull/261",
-   "opened": "2026-12-23"
-  },
-  {
-   "repo": "unslothai/unsloth",
-   "title": "Studio: preserve Codex MCP server working directories",
-   "url": "https://github.com/unslothai/unsloth/pull/25500",
-   "opened": "2026-12-23"
-  },
-  {
-   "repo": "unslothai/unsloth",
-   "title": "Studio: route QwenCloud Token Plan keys to their endpoint",
-   "url": "https://github.com/unslothai/unsloth/pull/25496",
-   "opened": "2026-12-23"
+   "title": "fix(openrouter): don't blacklist models for a limit on the account",
+   "url": "https://github.com/career-ops-hq/career-ops/pull/10039",
+   "opened": "2026-12-24"
   },
   {
    "repo": "career-ops-hq/career-ops",
-   "title": "fix(eval): keep a posted salary the pay check did not recognise",
-   "url": "https://github.com/career-ops-hq/career-ops/pull/9931",
-   "opened": "2026-12-23"
+   "title": "fix(gemini): size the output cap for a full report and name a cut-off reply",
+   "url": "https://github.com/career-ops-hq/career-ops/pull/10032",
+   "opened": "2026-12-24"
   },
   {
    "repo": "career-ops-hq/career-ops",
-   "title": "fix(eval-golden): grade the answer's verdict, not a draft in the reasoning",
-   "url": "https://github.com/career-ops-hq/career-ops/pull/9927",
-   "opened": "2026-12-23"
+   "title": "fix(merge-tracker): keep a known employer when a re-evaluation cannot name it",
+   "url": "https://github.com/career-ops-hq/career-ops/pull/10028",
+   "opened": "2026-12-24"
   },
   {
-   "repo": "career-ops-hq/career-ops",
-   "title": "fix(eval): read the verdict from the answer, not from the model's reasoning",
-   "url": "https://github.com/career-ops-hq/career-ops/pull/9925",
-   "opened": "2026-12-23"
+   "repo": "langchain-ai/deepagents",
+   "title": "fix(sdk): allow `compact_conversation` when the model reports no usage",
+   "url": "https://github.com/langchain-ai/deepagents/pull/8857",
+   "opened": "2026-12-24"
+  },
+  {
+   "repo": "langchain-ai/deepagents",
+   "title": "fix(sdk): skip version-control directories in local `grep` without ripgrep",
+   "url": "https://github.com/langchain-ai/deepagents/pull/8854",
+   "opened": "2026-12-24"
+  },
+  {
+   "repo": "vllm-project/vllm",
+   "title": "[Bugfix][Metrics] Keep the stats line at INFO while requests are unfinished",
+   "url": "https://github.com/vllm-project/vllm/pull/77422",
+   "opened": "2026-12-24"
   }
  ],
  "repositories": [
