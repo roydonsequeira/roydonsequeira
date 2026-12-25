@@ -1,11 +1,11 @@
 {
  "schema": 1,
  "about": "Public GitHub activity of github.com/roydonsequeira, written daily for Vaani on roydonsequeira.com. Dates are in India time (UTC+05:30).",
- "as_of": "2026-12-25",
- "generated_at": "2026-12-24T22:54Z",
+ "as_of": "2026-12-26",
+ "generated_at": "2026-12-25T22:55Z",
  "upstream": {
-  "merged": 115,
-  "open": 65,
+  "merged": 117,
+  "open": 70,
   "projects": 11,
   "since": "2026-10-03",
   "by_project": [
@@ -26,12 +26,12 @@
     "merged": 5
    },
    {
-    "repo": "microsoft/PyRIT",
-    "merged": 3
+    "repo": "StarTrail-org/PixelRAG",
+    "merged": 4
    },
    {
-    "repo": "StarTrail-org/PixelRAG",
-    "merged": 2
+    "repo": "microsoft/PyRIT",
+    "merged": 3
    },
    {
     "repo": "open-webui/oikb",
@@ -56,6 +56,59 @@
   ]
  },
  "days": [
+  {
+   "date": "2026-12-25",
+   "merged": [
+    {
+     "repo": "StarTrail-org/PixelRAG",
+     "title": "fix(index): re-render local documents edited since the last build",
+     "url": "https://github.com/StarTrail-org/PixelRAG/pull/261"
+    },
+    {
+     "repo": "StarTrail-org/PixelRAG",
+     "title": "fix(index): drop removed documents when an index is rebuilt",
+     "url": "https://github.com/StarTrail-org/PixelRAG/pull/251"
+    }
+   ],
+   "opened": [
+    {
+     "repo": "vllm-project/vllm",
+     "title": "[Bugfix][Pooling] Prepend Sentence Transformers prompts in /v2/embed",
+     "url": "https://github.com/vllm-project/vllm/pull/77854"
+    },
+    {
+     "repo": "langchain-ai/deepagents",
+     "title": "fix(code): use native tool search on Claude Fable 5.2 and Mythos 5.2",
+     "url": "https://github.com/langchain-ai/deepagents/pull/8876"
+    },
+    {
+     "repo": "unslothai/unsloth",
+     "title": "Studio GRPO: read exponents on leading-dot decimals",
+     "url": "https://github.com/unslothai/unsloth/pull/26506"
+    },
+    {
+     "repo": "StarTrail-org/PixelRAG",
+     "title": "fix(serve): search every IVF list when filtering by department",
+     "url": "https://github.com/StarTrail-org/PixelRAG/pull/267"
+    },
+    {
+     "repo": "unslothai/unsloth",
+     "title": "Studio RAG: omit the automatic minus on rounded spreadsheet zero",
+     "url": "https://github.com/unslothai/unsloth/pull/26410"
+    },
+    {
+     "repo": "langchain-ai/deepagents",
+     "title": "fix(sdk): match root `glob` patterns against `CompositeBackend` routes",
+     "url": "https://github.com/langchain-ai/deepagents/pull/8863"
+    },
+    {
+     "repo": "career-ops-hq/career-ops",
+     "title": "fix(openai-tailor): save only the HTML page from the model's reply",
+     "url": "https://github.com/career-ops-hq/career-ops/pull/10070"
+    }
+   ],
+   "pushed": []
+  },
   {
    "date": "2026-12-24",
    "merged": [],
@@ -309,88 +362,55 @@
     }
    ],
    "pushed": []
-  },
-  {
-   "date": "2026-12-19",
-   "merged": [
-    {
-     "repo": "career-ops-hq/career-ops",
-     "title": "fix(comp-fields): read the UK pa, pd and ph shorthand after a figure",
-     "url": "https://github.com/career-ops-hq/career-ops/pull/9449"
-    },
-    {
-     "repo": "career-ops-hq/career-ops",
-     "title": "fix(employment-type): read inflected forms of the temporary adjectives",
-     "url": "https://github.com/career-ops-hq/career-ops/pull/9390"
-    },
-    {
-     "repo": "career-ops-hq/career-ops",
-     "title": "fix(scan): cancel a local remote marker only when the negation is about it",
-     "url": "https://github.com/career-ops-hq/career-ops/pull/9388"
-    }
-   ],
-   "opened": [
-    {
-     "repo": "unslothai/unsloth",
-     "title": "Studio GRPO: read scientific notation in numeric rewards",
-     "url": "https://github.com/unslothai/unsloth/pull/24540"
-    },
-    {
-     "repo": "unslothai/unsloth",
-     "title": "Studio: keep OXC warnings from later target columns",
-     "url": "https://github.com/unslothai/unsloth/pull/24539"
-    }
-   ],
-   "pushed": []
   }
  ],
  "open_pull_requests": [
   {
+   "repo": "vllm-project/vllm",
+   "title": "[Bugfix][Pooling] Prepend Sentence Transformers prompts in /v2/embed",
+   "url": "https://github.com/vllm-project/vllm/pull/77854",
+   "opened": "2026-12-25"
+  },
+  {
+   "repo": "langchain-ai/deepagents",
+   "title": "fix(code): use native tool search on Claude Fable 5.2 and Mythos 5.2",
+   "url": "https://github.com/langchain-ai/deepagents/pull/8876",
+   "opened": "2026-12-25"
+  },
+  {
+   "repo": "unslothai/unsloth",
+   "title": "Studio GRPO: read exponents on leading-dot decimals",
+   "url": "https://github.com/unslothai/unsloth/pull/26506",
+   "opened": "2026-12-25"
+  },
+  {
+   "repo": "StarTrail-org/PixelRAG",
+   "title": "fix(serve): search every IVF list when filtering by department",
+   "url": "https://github.com/StarTrail-org/PixelRAG/pull/267",
+   "opened": "2026-12-25"
+  },
+  {
+   "repo": "unslothai/unsloth",
+   "title": "Studio RAG: omit the automatic minus on rounded spreadsheet zero",
+   "url": "https://github.com/unslothai/unsloth/pull/26410",
+   "opened": "2026-12-25"
+  },
+  {
+   "repo": "langchain-ai/deepagents",
+   "title": "fix(sdk): match root `glob` patterns against `CompositeBackend` routes",
+   "url": "https://github.com/langchain-ai/deepagents/pull/8863",
+   "opened": "2026-12-25"
+  },
+  {
+   "repo": "career-ops-hq/career-ops",
+   "title": "fix(openai-tailor): save only the HTML page from the model's reply",
+   "url": "https://github.com/career-ops-hq/career-ops/pull/10070",
+   "opened": "2026-12-25"
+  },
+  {
    "repo": "langchain-ai/deepagents",
    "title": "fix(sdk): keep the latest user request in the rubric grader transcript",
    "url": "https://github.com/langchain-ai/deepagents/pull/8859",
-   "opened": "2026-12-24"
-  },
-  {
-   "repo": "microsoft/PyRIT",
-   "title": "FIX: Don't force the JSON tool call when Claude rejects it",
-   "url": "https://github.com/microsoft/PyRIT/pull/5624",
-   "opened": "2026-12-24"
-  },
-  {
-   "repo": "career-ops-hq/career-ops",
-   "title": "fix(openrouter): don't blacklist models for a limit on the account",
-   "url": "https://github.com/career-ops-hq/career-ops/pull/10039",
-   "opened": "2026-12-24"
-  },
-  {
-   "repo": "career-ops-hq/career-ops",
-   "title": "fix(gemini): size the output cap for a full report and name a cut-off reply",
-   "url": "https://github.com/career-ops-hq/career-ops/pull/10032",
-   "opened": "2026-12-24"
-  },
-  {
-   "repo": "career-ops-hq/career-ops",
-   "title": "fix(merge-tracker): keep a known employer when a re-evaluation cannot name it",
-   "url": "https://github.com/career-ops-hq/career-ops/pull/10028",
-   "opened": "2026-12-24"
-  },
-  {
-   "repo": "langchain-ai/deepagents",
-   "title": "fix(sdk): allow `compact_conversation` when the model reports no usage",
-   "url": "https://github.com/langchain-ai/deepagents/pull/8857",
-   "opened": "2026-12-24"
-  },
-  {
-   "repo": "langchain-ai/deepagents",
-   "title": "fix(sdk): skip version-control directories in local `grep` without ripgrep",
-   "url": "https://github.com/langchain-ai/deepagents/pull/8854",
-   "opened": "2026-12-24"
-  },
-  {
-   "repo": "vllm-project/vllm",
-   "title": "[Bugfix][Metrics] Keep the stats line at INFO while requests are unfinished",
-   "url": "https://github.com/vllm-project/vllm/pull/77422",
    "opened": "2026-12-24"
   }
  ],
@@ -401,7 +421,7 @@
    "description": "Private, local-first AI agent: planning, sandboxed tools, four-tier memory, streaming UI and OpenTelemetry. Runs entirely on your machine with Ollama.",
    "language": "Python",
    "stars": 10,
-   "pushed": "2026-12-24"
+   "pushed": "2026-12-25"
   },
   {
    "name": "Skin-Lesion-Segmentation-in-TensorFlow-2.0",
